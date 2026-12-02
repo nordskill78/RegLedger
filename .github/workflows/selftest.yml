@@ -1,0 +1,36 @@
+name: selftest
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: jurisdiction.py --selftest
+        run: python tools/jurisdiction.py --selftest
+
+      - name: uscc.py --selftest
+        run: python tools/uscc.py --selftest
+
+      - name: playbook.py --selftest
+        run: python tools/playbook.py --selftest
+
+      - name: run.py --selftest
+        run: python tools/run.py --selftest
+
+      - name: sanctions.py --selftest
+        run: python tools/sanctions.py --selftest
+
+      - name: coverage.py --selftest
+        run: python tools/coverage.py --selftest
+
+      - name: playbook.py --check (all packs)
+        run: python tools/playbook.py --check
