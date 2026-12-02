@@ -1,0 +1,9 @@
+# SAMPLE DATA — see data/sanctions/SOURCE.md for the official Swiss SECO sanctions list download
+1;Rosneft;Russia-Ordinance
+2;Gazprombank;Russia-Ordinance
+3;Sberbank;Russia-Ordinance
+4;VTB Bank;Russia-Ordinance
+5;Novatek;Russia-Ordinance
+6;Sovcombank;Russia-Ordinance
+7;Vnesheconombank;Russia-Ordinance
+8;Rostec;Russia-Ordinance

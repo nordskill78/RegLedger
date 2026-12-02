@@ -1,0 +1,12 @@
+data/offshore/*
+!data/offshore/SOURCE.md
+data/sanctions/*
+!data/sanctions/SOURCE.md
+!data/sanctions/samples/
+!data/sanctions/samples/*
+runs/*
+!runs/.gitkeep
+__pycache__/
+*.pyc
+scratch_*/
+*.tmp

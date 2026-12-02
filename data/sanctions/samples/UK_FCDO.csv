@@ -1,0 +1,10 @@
+# SAMPLE DATA — see data/sanctions/SOURCE.md for the official UK OFSI Consolidated List download
+Group ID,Name,Regime,Country
+1,AL-QAIDA,Al-Qaida,-0-
+2,ISLAMIC STATE (DA'ESH),ISIL (Da'esh),-0-
+3,AL-SHABAAB,Al-Shabaab,-0-
+4,TALIBAN,Afghanistan,-0-
+5,JSC KALASHNIKOV CONCERN,Russia,-0-
+6,ROSNEFT OIL COMPANY,Russia,-0-
+7,GAZPROM,Russia,-0-
+8,WAGNER GROUP,Russia,-0-

@@ -1,0 +1,11 @@
+# SAMPLE DATA — see data/sanctions/SOURCE.md for the official OFAC SDN List download
+"1","AEROCARIBBEAN AIRLINES","-0-","CUBA","-0-","-0-","-0-","-0-","-0-","-0-","-0-","-0-"
+"2","BANCO NACIONAL DE CUBA","-0-","CUBA","-0-","-0-","-0-","-0-","-0-","-0-","-0-","-0-"
+"3","CIMEX CORPORATION","-0-","CUBA","-0-","-0-","-0-","-0-","-0-","-0-","-0-","-0-"
+"4","KOREA MINING DEVELOPMENT TRADING CORPORATION","-0-","DPRK2","-0-","-0-","-0-","-0-","-0-","-0-","-0-","-0-"
+"5","ISLAMIC REVOLUTIONARY GUARD CORPS","-0-","IRGC","-0-","-0-","-0-","-0-","-0-","-0-","-0-","-0-"
+"6","HIZBALLAH","-0-","SDGT","-0-","-0-","-0-","-0-","-0-","-0-","-0-","-0-"
+"7","BANK MELLI IRAN","-0-","IRAN","-0-","-0-","-0-","-0-","-0-","-0-","-0-","-0-"
+"8","BANK SEPAH","-0-","IRAN","-0-","-0-","-0-","-0-","-0-","-0-","-0-"
+"9","PETROLEOS DE VENEZUELA, S.A.","-0-","VENEZUELA","-0-","-0-","-0-","-0-","-0-","-0-","-0-","-0-"
+"10","AL-QAIDA","-0-","SDGT","-0-","-0-","-0-","-0-","-0-","-0-","-0-","-0-"

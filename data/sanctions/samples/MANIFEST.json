@@ -1,0 +1,15 @@
+{
+  "files": [
+    {"file": "OFAC_SDN.CSV", "date_in_file": "SAMPLE", "source_url": "https://sanctionslist.ofac.treas.gov/"},
+    {"file": "OFAC_ALT.CSV", "date_in_file": "SAMPLE", "source_url": "https://sanctionslist.ofac.treas.gov/"},
+    {"file": "OFAC_CONS_PRIM.CSV", "date_in_file": "SAMPLE", "source_url": "https://sanctionslist.ofac.treas.gov/"},
+    {"file": "OFAC_CONS_ALT.CSV", "date_in_file": "SAMPLE", "source_url": "https://sanctionslist.ofac.treas.gov/"},
+    {"file": "EU_FSF.csv", "date_in_file": "SAMPLE", "source_url": "https://webgate.ec.europa.eu/fsd/fsf"},
+    {"file": "US_CSL.csv", "date_in_file": "SAMPLE", "source_url": "https://www.trade.gov/consolidated-screening-list"},
+    {"file": "UK_FCDO.csv", "date_in_file": "SAMPLE", "source_url": "https://www.gov.uk/government/publications/financial-sanctions-consolidated-list-of-targets"},
+    {"file": "EU_ANNEX_IV.csv", "date_in_file": "SAMPLE", "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02014R0833"},
+    {"file": "CH_SECO.csv", "date_in_file": "SAMPLE", "source_url": "https://www.sesam.search.admin.ch/"},
+    {"file": "UN_CONSOLIDATED.csv", "date_in_file": "SAMPLE", "source_url": "https://www.un.org/securitycouncil/content/un-sc-consolidated-list"},
+    {"file": "AU_DFAT.csv", "date_in_file": "SAMPLE", "source_url": "https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list"}
+  ]
+}

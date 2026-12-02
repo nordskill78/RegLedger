@@ -1,0 +1,437 @@
+{
+ "iso2": "NL",
+ "name": "Netherlands",
+ "verified": "2026-08-19",
+ "note": "A jurisdiction with a rare combination: companies' annual accounts are public, while ownership is closed by law — the EU beneficial-owner register is inaccessible to anyone. Three fields that the Chinese registry gives away for free — capital, the director, headcount — are sold here, and cheaply. Live case run through in full.",
+ "identity_rules": [
+  "The identity key is the eight-digit trade register number. ⛔ SEARCHING BY IT RETURNS A FALSE ZERO: verified 19.08.2026 on both tabs against a control of 211 records for a third-party name. Search by name, cross-check the number in the found entity's record.",
+  "The search is not diacritic-sensitive: a query without a circumflex returns an entity recorded with a circumflex. Take the spelling from the statutory-name field in the record, not from what was typed.",
+  "The twelve-digit establishment number and the eight-digit registry number are different things. One entity can have several establishments and just as many establishment numbers.",
+  "The RSIN fiscal number is not shown in the free tier: it appears in the registry history and in the certified extract. The VAT number is built as NL + RSIN + B + sequence number.",
+  "Entities that have ceased activity and trade names that have lapsed are hidden by search filters by default. Clear the filters before drawing a conclusion, not after."
+ ],
+ "steps": [
+  {
+   "id": "nl-hr-search",
+   "order": 1,
+   "axis": "a1_identity",
+   "kind": "search",
+   "source": "Netherlands Trade Register search (Chamber of Commerce), open part",
+   "actor": "auto",
+   "auth": "none",
+   "geo": "ok",
+   "cost": "0",
+   "yields": [
+    "existence and registration status",
+    "statutory and trade name",
+    "registry number and establishment number",
+    "legal form",
+    "address",
+    "full description of the object of activity via the disclosure button"
+   ],
+   "control": "Heineken — must return over two hundred records; on 19.08.2026 it returned 211",
+   "null_means": "An empty result by NUMBER means nothing: search by number is broken. An empty result by name with filters cleared means the entity is absent both among active and among ceased entities.",
+   "traps": [
+    "⛔ SEARCH BY REGISTRY NUMBER RETURNS ZERO on an existing entity — on both the general tab and the registry tab. The same entity is found by name. Verified 19.08.2026.",
+    "⛔ SEARCH BY ADDRESS DOES NOT WORK, although the field's placeholder promises it. A query by an address where the entity in question is certainly located returns zero. The \"who else sits at this address\" axis is not closed in the free tier.",
+    "The activity description in the results is truncated with an ellipsis. The full wording is disclosed by the show button and differs from what the client calls it."
+   ]
+  },
+  {
+   "id": "nl-hr-catalog",
+   "order": 2,
+   "axis": "a3_financials",
+   "kind": "read",
+   "source": "Registry document catalogue for a specific entity",
+   "actor": "operator",
+   "auth": "none",
+   "geo": "ok",
+   "cost": "0",
+   "yields": [
+    "list of years for which accounts were filed, and the type of each filing",
+    "date the incorporation deed was filed",
+    "presence or absence of articles amendments and merger deeds",
+    "a direct notation of the absence of group ties",
+    "prices of every paid product for this entity"
+   ],
+   "null_means": "Absence of an item in the catalogue means the document was not filed for that entity.",
+   "traps": [
+    "⭐ A FREE AXIS THAT CHINA DOES NOT HAVE: the list of filed accounts is visible before payment. The mark \"provisional\" means the members' meeting has not adopted the accounts.",
+    "The list of filed notarial deeds reveals whether the articles have changed: one \"incorporation deed\" entry and no \"amendment of articles\" entry means the articles have not changed since incorporation.",
+    "Group ties are marked directly: \"not available for this company — no group ties.\" This is a registry record, not an empty field.",
+    "⚠️ CORRECTED 21.08.2026: THE STEP IS NOT MACHINE-READABLE, IT IS OPERATOR-RUN. Measurement: the catalogue lives inside a browser-side application — direct requests to plausible addresses return 404, the registry's machine interface requires a key (401). Plan the step through the browser; record a 404 from guessing the address as a guessing failure, NOT as the source going silent."
+   ],
+   "control": "⭐ On 18.08.2026 the catalogue for a live entity (the Chamber of Commerce number of the live entity is withheld in the public edition) returned a NON-EMPTY list: annual accounts for seven years — 2019–2025 — with each filing classified, registry history from 23 May 2010, an overview of filed documents and the filed notarial deeds themselves. ⭐⭐ THE MOST VALUABLE KIND OF CONTROL: on group ties the catalogue did not stay silent but printed a DIRECT NOTE \"not available for this company — no group ties.\" A source that can say \"no\" in words makes a negative conclusion drawn from it safe. Repeat measurement on 21.08.2026: direct requests to catalogue addresses return 404, the registry's machine interface returns 401 without a key."
+  },
+  {
+   "id": "nl-hr-history",
+   "order": 3,
+   "axis": "a2_status",
+   "kind": "lookup",
+   "source": "Trade register history from 23 May 2010",
+   "actor": "operator",
+   "auth": "account",
+   "geo": "ok",
+   "cost": "2,95 €",
+   "yields": [
+    "RSIN fiscal number",
+    "former statutory and trade names",
+    "former addresses with start and end dates",
+    "former descriptions of activity",
+    "officers who have left office"
+   ],
+   "control": "for the entity under review, the address column must contain at least the current address; emptiness in ALL columns for an otherwise non-empty record is a sign of a fault, not of unchangedness",
+   "null_means": "An empty column means the absence of CHANGES in that column, not the absence of a value. An empty column of departed officers means no one has left the governing body.",
+   "traps": [
+    "⭐ Gives the RSIN, which is not in the free tier, and thereby opens VAT-number verification.",
+    "Address changes are recorded at the ESTABLISHMENT, while the legal entity itself may have an empty address history. Read both columns."
+   ]
+  },
+  {
+   "id": "nl-hr-extract",
+   "order": 4,
+   "axis": "a4_management",
+   "kind": "lookup",
+   "source": "Trade register extract, digitally certified",
+   "actor": "operator",
+   "auth": "account",
+   "geo": "ok",
+   "cost": "9,60 € certified by e-mail; 2,95 € on-screen view without certification; 19,20 € certified on paper by post",
+   "yields": [
+    "officers by name, their powers and dates of taking office",
+    "the sole shareholder, if recorded",
+    "AUTHORISED AND PAID-UP CAPITAL",
+    "headcount",
+    "date of first registration and date of the incorporation deed",
+    "wording on whether the latest accounts have been adopted",
+    "activity codes"
+   ],
+   "control": "certification is verified programmatically from the file: signature range, ETSI.CAdES.detached form, QcCompliance and QcType statements with the value \"seal\" in the certificate",
+   "null_means": "Absence of the officers field means the registry does not publish it for this legal form, not the absence of a governing body.",
+   "traps": [
+    "⭐ THIS IS WHERE ALL THE SHORTFALL SITS: capital, officers and headcount are absent as a class in the free tier.",
+    "⛔ THE DIGITAL SEAL DIES ON PRINTING. The registry states directly: the document retains validity only while transmitted digitally. A client who needs paper should order the paper version for 19,20 €, not print the digital one. The opposite of Liechtenstein, where a printout carries a presumption of authenticity.",
+    "The extract states its own certification in printed text on every page and names where to verify it. No explanation to the client is required.",
+    "The English edition is selected at order time at no extra cost."
+   ]
+  },
+  {
+   "id": "nl-hr-deed",
+   "order": 5,
+   "axis": "a7_ownership",
+   "kind": "lookup",
+   "source": "Incorporation deed and other filed notarial deeds",
+   "actor": "operator",
+   "auth": "account",
+   "geo": "ok",
+   "cost": "from 3,90 € uncertified; 9,60 € certified",
+   "yields": [
+    "FOUNDERS BY NAME",
+    "number, numbering and nominal value of each founder's shares",
+    "first directors",
+    "the notary, their office and official number",
+    "end date of the first financial year",
+    "full text of the articles with the object of activity"
+   ],
+   "control": "the processing page at the end of the deed must contain the registry's acceptance report: date, time, the notary's name and the result of verifying their signature",
+   "null_means": "Absence of a deed in the catalogue means the company was incorporated before deeds were digitised, not the absence of founders.",
+   "traps": [
+    "⭐ THE ONLY LAWFUL ROUTE TO THE OWNER when the Union's beneficial-owner register is closed.",
+    "⛔ PART OF THE INFORMATION IS REDACTED BY THE REGISTRY ITSELF: redaction bars sit over the scan. Places of birth, document numbers and home addresses are covered. A purchased deed is a redacted copy, not the full text.",
+    "⛔ THE OWNERSHIP STRUCTURE IN THE DEED IS AS OF THE DAY OF INCORPORATION. Share transfers are notarial but are not entered in the trade register and are publicly invisible. An unchanged charter and an unchanged governing body are circumstantial arguments, not proof.",
+    "The deed is notarial and always in Dutch: there is no English edition of deeds.",
+    "The presence of a sworn translator in the deed means the founder did not know the language, and names whose address the translator used."
+   ]
+  },
+  {
+   "id": "nl-hr-accounts",
+   "order": 6,
+   "axis": "a3_financials",
+   "kind": "lookup",
+   "source": "Annual accounts for a specific financial year",
+   "actor": "operator",
+   "auth": "account",
+   "geo": "ok",
+   "cost": "from 3,90 € per year",
+   "yields": [
+    "balance sheet total",
+    "equity",
+    "fixed and current assets",
+    "liabilities",
+    "in some cases average headcount"
+   ],
+   "null_means": "Absence of a year in the list means no accounts were filed for that year.",
+   "traps": [
+    "Small and micro companies file an abridged balance sheet WITHOUT a profit-and-loss account: there will be no revenue or profit in it. This is a property of the size regime, the same for every company of that size.",
+    "Authorised capital is taken from the extract, not from here: accounts are needed for the balance sheet and equity."
+   ],
+   "control": "the list of years in the free catalogue and the years offered for purchase must match: a discrepancy means a catalogue fault, not the absence of accounts"
+  },
+  {
+   "id": "nl-hr-filings",
+   "order": 7,
+   "axis": "a8_group",
+   "kind": "lookup",
+   "source": "Overview of filed documents",
+   "actor": "operator",
+   "auth": "account",
+   "geo": "ok",
+   "cost": "2,95 €",
+   "yields": [
+    "merger proposals",
+    "LIABILITY STATEMENTS of a parent company"
+   ],
+   "null_means": "Absence of a liability statement does not mean the absence of a parent company.",
+   "traps": [
+    "⭐ A liability statement reveals a parent company even when the group tie is not recorded in the registry."
+   ],
+   "control": "the overview must contain no fewer entries than are visible in the free catalogue of filed documents for the same entity"
+  },
+  {
+   "id": "nl-insolvency",
+   "order": 8,
+   "axis": "a5_insolvency",
+   "kind": "search",
+   "source": "Central Insolvency Register of the Dutch Judiciary",
+   "actor": "auto",
+   "auth": "none",
+   "geo": "ok",
+   "cost": "0",
+   "yields": [
+    "bankruptcy, suspension of payment, debt restructuring",
+    "the date as of which the information is updated"
+   ],
+   "control": "⛔ CONTROL ON THIS SOURCE DID NOT PASS: common words in company names returned zero. A negative conclusion is not published on this source alone — the axis is closed by the official gazette repository",
+   "null_means": "Zero means the absence of an OPEN procedure and of a record within the retention period. The register keeps a record for six months after the closure notice is published and has been maintained since 1 January 2005.",
+   "traps": [
+    "Retention is limited: history beyond the period is closed off by the official gazette repository, which has no limit."
+   ]
+  },
+  {
+   "id": "nl-officiele-bekendmakingen",
+   "order": 9,
+   "axis": "a5_insolvency",
+   "kind": "search",
+   "source": "Single repository of official publications of the Kingdom of the Netherlands",
+   "actor": "auto",
+   "auth": "none",
+   "geo": "ok",
+   "cost": "0",
+   "yields": [
+    "bankruptcy and liquidation notices",
+    "supervisory authority decisions",
+    "administrative acts against the entity",
+    "merger publications"
+   ],
+   "control": "the word \"bankruptcy\" — over twenty-eight thousand records; the entity's city of registration — over seventeen thousand",
+   "null_means": "Zero with the control passed means no mentions for the entire period the repository has been kept.",
+   "traps": [
+    "Check both spellings of the name if it contains diacritics."
+   ]
+  },
+  {
+   "id": "nl-courts",
+   "order": 10,
+   "axis": "a6_litigation",
+   "kind": "search",
+   "source": "Official database of published Dutch court decisions",
+   "actor": "auto",
+   "auth": "none",
+   "geo": "ok",
+   "cost": "0",
+   "yields": [
+    "published court decisions of all instances by full-text query"
+   ],
+   "control": "a distinctive word from the name — must return a non-empty result; on the verified case it returned 119 decisions",
+   "null_means": "⛔ NOT EVERYTHING is published: the database itself states that only part of the decisions are published, by selection criteria. Zero means absence from the PUBLISHED corpus, not absence of disputes.",
+   "traps": [
+    "The search box in the results side panel does not work: search again from the start page.",
+    "Take an exact phrase in quotation marks, otherwise the search splits it into words."
+   ]
+  },
+  {
+   "id": "nl-bag",
+   "order": 11,
+   "axis": "a10_reality",
+   "kind": "lookup",
+   "source": "Basic Register of Addresses and Buildings (Cadastre)",
+   "actor": "auto",
+   "auth": "none",
+   "geo": "ok",
+   "cost": "0",
+   "yields": [
+    "BUILDING PURPOSE — residential or non-residential",
+    "year built",
+    "floor area",
+    "object status",
+    "building and object identifiers",
+    "municipality"
+   ],
+   "control": "for any known address an object with an identifier must be returned; the identifier is cross-checked against the energy-label register",
+   "null_means": "Absence of an object means an error in how the address was written, not the absence of a building.",
+   "traps": [
+    "⭐ A DIRECT ANALOGUE OF THE CHINESE \"PRODUCTION REALITY\" AXIS: shows whether the address holds an office or a residential building.",
+    "Input format: \"Street N, POSTCODE\". The format \"POSTCODE N\" leads to a different city.",
+    "⛔ The record header updates with a delay: after changing the query it may still show the PREVIOUS object while the fields are already new. Open the record by identifier again."
+   ]
+  },
+  {
+   "id": "nl-energielabel",
+   "order": 12,
+   "axis": "a10_reality",
+   "kind": "lookup",
+   "source": "State register of building energy labels",
+   "actor": "auto",
+   "auth": "none",
+   "geo": "ok",
+   "cost": "0",
+   "yields": [
+    "label class",
+    "survey date and registration date",
+    "heated-zone floor area",
+    "certificate holder",
+    "building identifiers — cross-checked against the basic address register"
+   ],
+   "control": "the building identifiers must match those returned by the basic address register",
+   "null_means": "Absence of a label means the object has not been sold, let, or put into operation since 2008.",
+   "traps": [
+    "⭐ The label is mandatory on sale, letting, and putting an object into operation: its date is an independent time anchor for a transaction involving the premises.",
+    "Gives a second, independent confirmation of the building's purpose and floor area."
+   ]
+  },
+  {
+   "id": "nl-vies",
+   "order": 13,
+   "axis": "a9_licence",
+   "kind": "lookup",
+   "source": "European Commission VAT Information Exchange System (VIES)",
+   "actor": "auto",
+   "auth": "none",
+   "geo": "ok",
+   "cost": "0",
+   "yields": [
+    "validity of the number for intra-Union transactions"
+   ],
+   "control": "the system's own status page must show the member state green at the time of the query; otherwise the answer means nothing",
+   "null_means": "\"Invalid\" means the absence of registration FOR CROSS-BORDER transactions within the Union, not the absence of a tax registration altogether.",
+   "traps": [
+    "Requires the RSIN, which appears only in the registry history or in the certified extract.",
+    "The number is built as NL + RSIN + B + sequence number. Check at least the first two sequence numbers."
+   ]
+  },
+  {
+   "id": "nl-afm-dnb",
+   "order": 14,
+   "axis": "a9_licence",
+   "kind": "search",
+   "source": "Licence register of the financial markets supervisor (AFM) and the public register of the central bank (DNB)",
+   "actor": "auto",
+   "auth": "none",
+   "geo": "ok",
+   "cost": "0",
+   "yields": [
+    "licences of financial intermediaries and advisers",
+    "status of a bank, payment and e-money institution, exchange office, insurer, pension fund",
+    "TRUST OFFICE STATUS"
+   ],
+   "control": "a common word in company names — must return a non-empty result; on 19.08.2026 it returned 1,870 and 9 records respectively",
+   "null_means": "Zero means the absence of a licence, not the absence of activity.",
+   "traps": [
+    "⭐ A company providing registered-office, directorship or administration services is required to hold a trust-office licence. Its absence given such an object of activity is an independent circumstance.",
+    "The licence register is exported in full as XML and CSV — suitable for local verification, like sanctions lists."
+   ]
+  },
+  {
+   "id": "nl-tenders",
+   "order": 15,
+   "axis": "a11_procurement",
+   "kind": "search",
+   "source": "Dutch public procurement platform and the Supplement to the Official Journal of the European Union",
+   "actor": "auto",
+   "auth": "none",
+   "geo": "ok",
+   "cost": "0",
+   "yields": [
+    "notices and award announcements of contracts with public buyers"
+   ],
+   "control": "a distinctive word from the name — must return a non-empty result on both platforms; on 19.08.2026 it returned 14 and about 5,900",
+   "null_means": "Zero means the absence of contracts with public buyers covered by the platform.",
+   "traps": [
+    "⛔ THE NATIONAL PLATFORM HAS A \"LAST THIRTY DAYS\" FILTER ON BY DEFAULT. Clear it BEFORE the query, otherwise zero means only the window.",
+    "Take an exact phrase in quotation marks."
+   ]
+  },
+  {
+   "id": "nl-webarchive",
+   "order": 16,
+   "axis": "a12_web",
+   "kind": "lookup",
+   "source": "Domain name system and the internet archive",
+   "actor": "auto",
+   "auth": "none",
+   "geo": "ok",
+   "cost": "0",
+   "yields": [
+    "existence of an active domain in the main zones",
+    "EXISTENCE OF ARCHIVED SNAPSHOTS OF PAGES OVER ALL TIME"
+   ],
+   "control": "a neighbouring domain name of the same root must have both a record and archived snapshots",
+   "null_means": "Absence of archived snapshots means a site under this name never existed at any point, not that it is closed today.",
+   "traps": [
+    "The archive answers more strongly than checking an active record: it distinguishes \"not now\" from \"never was\"."
+   ]
+  },
+  {
+   "id": "nl-kadaster",
+   "order": 17,
+   "axis": "a13_property",
+   "kind": "lookup",
+   "source": "Title extract for the object (Cadastre)",
+   "actor": "operator",
+   "auth": "account",
+   "geo": "ok",
+   "cost": "about 3,10 €",
+   "yields": [
+    "owner of the object at the company's address — a natural or legal person"
+   ],
+   "null_means": "Not ordered.",
+   "traps": [
+    "Personal data of a natural person: kept only in the order file, not carried into memory."
+   ],
+   "control": "for an address with a known existing building the extract must return an object; the cadastral identifier is cross-checked against the basic register of addresses and buildings"
+  }
+ ],
+ "verify_endpoints": [
+  "A certified extract states its own certification in printed text on every page and names the method of verification. Verification is done by a viewer application that reads the electronic seal.",
+  "The qualified nature of the seal is verified from the file: signature range, ETSI.CAdES.detached form, a separate ETSI.RFC3161 timestamp, a validation-data store, and in the certificate the QcCompliance, QcSSCD and QcType statements with the value \"seal\"."
+ ],
+ "windows": [
+  "The supervisor's licence register prints the date of its own update on the results page — quote it together with the result.",
+  "The central bank's public register updates every business day at six in the morning.",
+  "The Central Insolvency Register prints the date as of which the information is current."
+ ],
+ "mirrors": [
+  "Commercial credit reports give payment behaviour, a credit limit and an officer's network — which other legal entities they hold office in. Price range 30–75 €. A direct analogue of the affiliated-persons list in the China route.",
+  "The single search across the Union's registers is closed by an anti-spam slider and a mandatory consent checkbox: an operator step, and it gives nothing beyond the record card."
+ ],
+ "derivations": [
+  "A matching start date between the first address and the incorporation deed means the company has not moved between birth and the first recorded change.",
+  "An empty column of departed officers alongside a non-empty governing body means the current composition is the same as at incorporation.",
+  "One entry in the list of notarial deeds means the name, seat, object of activity and share capital have not changed since incorporation: all four run through the articles.",
+  "Absence of accounts for the incorporation year is explained by an extended first financial year — its end date is recorded in the incorporation deed and is verified against it, not assumed.",
+  "A company address matching the founder's address in municipal records means registration at the member's place of residence."
+ ],
+ "demandables": [
+  "A certified extract — 9,60 €, ordered by us directly, without an intermediary and without local ID verification. A counterparty's refusal to provide a document of this price is itself a circumstance.",
+  "The full package from the registry for one entity: extract 9,60 plus accounts from 3,90 per year plus incorporation deed 9,60 plus history 2,95 plus overview of filed documents 2,95."
+ ],
+ "closed": [
+  "⛔ Beneficial owners — public access to the EU beneficial-owner register is closed by a ruling of the Court of Justice of the European Union. Not opened for any money for any Union company.",
+  "⛔ Share transfers after incorporation — notarial but not entered in the trade register, publicly invisible.",
+  "⛔ Asset seizures — the register is not public.",
+  "⛔ Tax arrears — not published by name.",
+  "⛔ Neighbours at the same address — the trade register's address search is broken, the axis is not closed in the free tier.",
+  "⛔ Revenue and profit of a small company — the abridged balance sheet does not contain them."
+ ],
+ "global_steps": []
+}

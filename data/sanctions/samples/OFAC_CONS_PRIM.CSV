@@ -1,0 +1,9 @@
+# SAMPLE DATA — see data/sanctions/SOURCE.md for the official OFAC Consolidated (Non-SDN) List download
+"1","AVIATION INDUSTRY CORPORATION OF CHINA","entity","CMIC","-0-"
+"2","ROSNEFT OIL COMPANY","entity","SSI-RUSSIA","-0-"
+"3","GAZPROM","entity","SSI-RUSSIA","-0-"
+"4","CHINA NATIONAL OFFSHORE OIL CORPORATION","entity","CMIC","-0-"
+"5","SEMICONDUCTOR MANUFACTURING INTERNATIONAL CORPORATION","entity","CMIC","-0-"
+"6","HANGZHOU HIKVISION DIGITAL TECHNOLOGY CO., LTD.","entity","CMIC","-0-"
+"7","VNESHECONOMBANK","entity","SSI-RUSSIA","-0-"
+"8","SBERBANK","entity","SSI-RUSSIA","-0-"

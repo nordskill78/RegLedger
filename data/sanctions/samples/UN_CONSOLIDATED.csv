@@ -1,0 +1,9 @@
+# SAMPLE DATA — see data/sanctions/SOURCE.md for the official UN Security Council Consolidated List download
+1;AL-QAIDA;QDe.001
+2;TALIBAN;-0-
+3;ISIL (DA'ESH);QDe.115
+4;AL-SHABAAB;-0-
+5;BOKO HARAM;QDe.138
+6;LASHKAR-E-TAYYIBA;QDe.118
+7;JAISH-I-MOHAMMED;QDe.019
+8;HAQQANI NETWORK;QDe.012

@@ -1,0 +1,10 @@
+# SAMPLE DATA — see data/sanctions/SOURCE.md for the official US Consolidated Screening List download
+source,name,list,country
+"Entity List","Huawei Technologies Co., Ltd.","BIS Entity List","China"
+"Entity List","ZTE Corporation","BIS Entity List","China"
+"Entity List","Semiconductor Manufacturing International Corporation","BIS Entity List","China"
+"Entity List","SZ DJI Technology Co., Ltd.","BIS Entity List","China"
+"Entity List","Hangzhou Hikvision Digital Technology Co., Ltd.","BIS Entity List","China"
+"Entity List","Megvii Technology Limited","BIS Entity List","China"
+"Entity List","China North Industries Group Corporation (NORINCO)","BIS Entity List","China"
+"Entity List","Kaspersky Lab","BIS Entity List","Russia"
