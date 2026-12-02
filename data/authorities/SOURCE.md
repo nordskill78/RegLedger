@@ -50,8 +50,8 @@ verification of content.**
 
 ## Provenance
 
-The three scripts were drafted with an LLM-based coding assistant under the author's direction and
-review, and run on 2026-10-05; the raw outputs are included unedited. The scripts use only the
+The three scripts were drafted with an LLM-based coding assistant under the author's direction, and
+run on 2026-10-05; the raw outputs are included unedited. The scripts use only the
 Python standard library and `curl`. Re-run them from this folder's parent with
 `python scripts/authorities/fetch_list.py`, then `probe_here.py`, then `geo_check.py` (the scripts
 read and write `registers.json`, `probe_pt.json`, `geo_check.json` in the current directory).

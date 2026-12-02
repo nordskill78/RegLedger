@@ -122,24 +122,19 @@ These six, plus `playbook.py --check` over all packs, run in CI (`.github/workfl
 
 ## Provenance of this repository
 
-RegLedger applies its own rule to itself: every substantive artefact here has a
-human origin that can be pointed to.
+This repository was built by its author together with LLM-based AI assistants
+(Claude), working in sessions that the author directs. That covers all of it:
+the jurisdiction packs, the coverage registry, the schemas, the Python tools,
+the documentation and the English translation. The live checks of registers on
+which the packs are based were run by the author and by AI assistants acting on
+the author's instructions; their raw outputs are kept.
 
-- **Jurisdiction packs, the coverage registry, the schemas and every design
-  decision** (positive-control rule, `null_means` semantics, the T0–T4 grading,
-  "reads but does not judge") come from live counterparty checks run by the
-  author in 2026 — registers opened by hand, controls run, traps recorded with
-  dates.
-- **The Python tools** are a thin standard-library layer around that knowledge.
-  They were drafted with an LLM-based coding assistant under the author's
-  direction and review, then translated and cleaned the same way; the author is
-  accountable for every line and can explain every decision.
-- **Work funded by grants** is delivered as verification artefacts (run files,
-  source responses, dated controls) and, for code, by named human contributors;
-  commits that carry generated code say so in the commit message.
-
-No language model is part of the toolkit: everything it does is deterministic
-and reproducible from public sources.
+The project aims at a verification method that runs without human steps in the
+loop. No language model is part of the toolkit at run time: the tools are
+deterministic standard-library code, reproducible from public sources. Commits
+that carry AI-drafted material say so in the commit message; the first
+commit of 2 December 2026 does not itemise this, and the statement above
+covers it.
 
 ## Contributing and licence
 
