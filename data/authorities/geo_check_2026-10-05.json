@@ -1,0 +1,5987 @@
+{
+"http://abr.business.gov.au/": {
+"countries": [
+"AU"
+],
+"here": {
+"class": "refused",
+"code": null
+},
+"local": [
+"au1"
+],
+"ok": {
+"au1": false,
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"au1": [
+"Connection refused",
+null
+],
+"br1": [
+"Connection refused",
+null
+],
+"de1": [
+"Connection refused",
+null
+],
+"in1": [
+"Connection refused",
+null
+],
+"jp1": [
+"Connection refused",
+null
+],
+"sg1": [
+"Connection refused",
+null
+],
+"uk1": [
+"Connection refused",
+null
+],
+"us1": [
+"Connection refused",
+null
+]
+}
+},
+"http://addinter.service24.rlp.de/cgi-bin-inter/stiftung1.mbr/start": {
+"countries": [
+"DE"
+],
+"here": {
+"class": "http",
+"code": 403
+},
+"local": [
+"de1",
+"de2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"de2": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Forbidden",
+"403"
+],
+"de1": [
+"Forbidden",
+403
+],
+"de2": [
+"Forbidden",
+"403"
+],
+"in1": [
+"Forbidden",
+"403"
+],
+"jp1": [
+"Forbidden",
+"403"
+],
+"sg1": [
+"Forbidden",
+"403"
+],
+"uk1": [
+"Forbidden",
+"403"
+],
+"us1": [
+"Forbidden",
+"403"
+]
+}
+},
+"http://apiguinee.gov.gn": {
+"countries": [
+"GN"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://contribuyente.seniat.gob.ve/BuscaRif/BuscaRif.jsp": {
+"countries": [
+"VE"
+],
+"here": {
+"class": "http",
+"code": 403
+},
+"local": [],
+"ok": {
+"br1": true,
+"de1": true,
+"in1": true,
+"jp1": true,
+"sg1": true,
+"uk1": true,
+"us1": true
+},
+"raw": {
+"br1": [
+"Moved Temporarily",
+"302"
+],
+"de1": [
+"Moved Temporarily",
+302
+],
+"in1": [
+"Moved Temporarily",
+"302"
+],
+"jp1": [
+"Moved Temporarily",
+"302"
+],
+"sg1": [
+"Moved Temporarily",
+"302"
+],
+"uk1": [
+"Moved Temporarily",
+"302"
+],
+"us1": [
+"Moved Temporarily",
+"302"
+]
+}
+},
+"http://egov.sos.state.or.us/br/pkg_web_name_srch_inq.login": {
+"countries": [
+"US"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"us1",
+"us2"
+],
+"ok": {
+"br1": false,
+"de1": true,
+"in1": false,
+"jp1": true,
+"sg1": true,
+"uk1": true,
+"us1": true,
+"us2": true
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Moved Temporarily",
+302
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Moved Temporarily",
+"302"
+],
+"sg1": [
+"Moved Temporarily",
+"302"
+],
+"uk1": [
+"Moved Temporarily",
+"302"
+],
+"us1": [
+"Moved Temporarily",
+"302"
+],
+"us2": [
+"Moved Temporarily",
+"302"
+]
+}
+},
+"http://egr.gov.by/egrn/index.jsp?language=en": {
+"countries": [
+"BY"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://en.seo.ir": {
+"countries": [
+"IR"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"ir1",
+"ir2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"ir1": true,
+"ir2": true,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"ir1": [
+"Moved Temporarily",
+"302"
+],
+"ir2": [
+"Moved Temporarily",
+"302"
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://jucis.df.gov.br/": {
+"countries": [
+"BR"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"br1"
+],
+"ok": {
+"br1": true,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Found",
+"302"
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://mblsportal.sos.state.mn.us/": {
+"countries": [
+"US"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"us1",
+"us2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false,
+"us2": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+],
+"us2": [
+"Connection timed out",
+null
+]
+}
+},
+"http://or.portor.hr/pretraga.htm": {
+"countries": [
+"HR"
+],
+"here": {
+"class": "refused",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection refused",
+null
+],
+"de1": [
+"Connection refused",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection refused",
+null
+],
+"sg1": [
+"Connection refused",
+null
+],
+"uk1": [
+"Connection refused",
+null
+],
+"us1": [
+"Connection refused",
+null
+]
+}
+},
+"http://registre.mci.gouv.ht/": {
+"countries": [
+"HT"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://registro-publico.gob.pa": {
+"countries": [
+"PA"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": true,
+"de1": false,
+"in1": false,
+"jp1": true,
+"sg1": false,
+"uk1": false,
+"us1": true
+},
+"raw": {
+"br1": [
+"Found",
+"302"
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Found",
+"302"
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Found",
+"302"
+]
+}
+},
+"http://reports.bulstat.bg:8081/bulstat-ireports/report.jsf?x_rpt=rpt1": {
+"countries": [
+"BG"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"bg1"
+],
+"ok": {
+"bg1": false,
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"bg1": [
+"Connection timed out",
+null
+],
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://secrs.gov.ba/en/": {
+"countries": [
+"BA"
+],
+"here": {
+"class": "reset",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": true,
+"de1": true,
+"in1": true,
+"jp1": true,
+"sg1": true,
+"uk1": true,
+"us1": true
+},
+"raw": {
+"br1": [
+"Moved Permanently",
+"301"
+],
+"de1": [
+"Moved Permanently",
+301
+],
+"in1": [
+"Moved Permanently",
+"301"
+],
+"jp1": [
+"Moved Permanently",
+"301"
+],
+"sg1": [
+"Moved Permanently",
+"301"
+],
+"uk1": [
+"Moved Permanently",
+"301"
+],
+"us1": [
+"Moved Permanently",
+"301"
+]
+}
+},
+"http://www.afip.gob.ar/sitio/externos/": {
+"countries": [
+"AR"
+],
+"here": {
+"class": "reset",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection reset by peer",
+null
+],
+"de1": [
+"Connection reset by peer",
+null
+],
+"in1": [
+"Connection reset by peer",
+null
+],
+"jp1": [
+"Connection reset by peer",
+null
+],
+"sg1": [
+"Connection reset by peer",
+null
+],
+"uk1": [
+"Connection reset by peer",
+null
+],
+"us1": [
+"Connection reset by peer",
+null
+]
+}
+},
+"http://www.bipa.na": {
+"countries": [
+"NA"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.birosag.hu/allampolgaroknak/civil-szervezetek/civil-szervezetek-nevjegyzeke-kereses": {
+"countries": [
+"HU"
+],
+"here": {
+"class": "http",
+"code": 403
+},
+"local": [
+"hu1"
+],
+"ok": {
+"br1": true,
+"de1": true,
+"hu1": true,
+"in1": true,
+"jp1": true,
+"sg1": true,
+"uk1": true,
+"us1": true
+},
+"raw": {
+"br1": [
+"Moved Permanently",
+"301"
+],
+"de1": [
+"Moved Permanently",
+301
+],
+"hu1": [
+"Moved Permanently",
+"301"
+],
+"in1": [
+"Moved Permanently",
+"301"
+],
+"jp1": [
+"Moved Permanently",
+"301"
+],
+"sg1": [
+"Moved Permanently",
+"301"
+],
+"uk1": [
+"Moved Permanently",
+"301"
+],
+"us1": [
+"Moved Permanently",
+"301"
+]
+}
+},
+"http://www.ceara.gov.br/": {
+"countries": [
+"BR"
+],
+"here": {
+"class": "http",
+"code": 403
+},
+"local": [
+"br1"
+],
+"ok": {
+"br1": true,
+"de1": true,
+"in1": true,
+"jp1": true,
+"sg1": true,
+"uk1": true,
+"us1": true
+},
+"raw": {
+"br1": [
+"Moved Permanently",
+"301"
+],
+"de1": [
+"Moved Permanently",
+301
+],
+"in1": [
+"Moved Permanently",
+"301"
+],
+"jp1": [
+"Moved Permanently",
+"301"
+],
+"sg1": [
+"Moved Permanently",
+"301"
+],
+"uk1": [
+"Moved Permanently",
+"301"
+],
+"us1": [
+"Moved Permanently",
+"301"
+]
+}
+},
+"http://www.concord-sots.ct.gov/CONCORD/online?sn=InquiryServlet&eid=99": {
+"countries": [
+"US"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"us1",
+"us2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false,
+"us2": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+],
+"us2": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.covip.it/": {
+"countries": [
+"IT"
+],
+"here": {
+"class": "http",
+"code": 403
+},
+"local": [
+"it2"
+],
+"ok": {
+"br1": true,
+"de1": true,
+"in1": true,
+"it2": true,
+"jp1": true,
+"sg1": true,
+"uk1": true,
+"us1": true
+},
+"raw": {
+"br1": [
+"Moved Permanently",
+"301"
+],
+"de1": [
+"Moved Permanently",
+301
+],
+"in1": [
+"Moved Permanently",
+"301"
+],
+"it2": [
+"Moved Permanently",
+"301"
+],
+"jp1": [
+"Moved Permanently",
+"301"
+],
+"sg1": [
+"Moved Permanently",
+"301"
+],
+"uk1": [
+"Moved Permanently",
+"301"
+],
+"us1": [
+"Moved Permanently",
+"301"
+]
+}
+},
+"http://www.dgsfp.mineco.es/en/Paginas/Iniciocarrousel.aspx": {
+"countries": [
+"ES"
+],
+"here": {
+"class": "reset",
+"code": null
+},
+"local": [
+"es1",
+"es2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"es1": false,
+"es2": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Broken pipe",
+null
+],
+"de1": [
+"Broken pipe",
+null
+],
+"es1": [
+"Broken pipe",
+null
+],
+"es2": [
+"Broken pipe",
+null
+],
+"in1": [
+"Broken pipe",
+null
+],
+"jp1": [
+"Broken pipe",
+null
+],
+"sg1": [
+"Broken pipe",
+null
+],
+"uk1": [
+"Broken pipe",
+null
+],
+"us1": [
+"Broken pipe",
+null
+]
+}
+},
+"http://www.dos.ny.gov/corps/bus_entity_search.html": {
+"countries": [
+"US"
+],
+"here": {
+"class": "reset",
+"code": null
+},
+"local": [
+"us1",
+"us2"
+],
+"ok": {
+"br1": true,
+"de1": true,
+"in1": true,
+"jp1": true,
+"sg1": true,
+"uk1": true,
+"us1": true,
+"us2": true
+},
+"raw": {
+"br1": [
+"Moved Permanently",
+"301"
+],
+"de1": [
+"Moved Permanently",
+301
+],
+"in1": [
+"Moved Permanently",
+"301"
+],
+"jp1": [
+"Moved Permanently",
+"301"
+],
+"sg1": [
+"Moved Permanently",
+"301"
+],
+"uk1": [
+"Moved Permanently",
+"301"
+],
+"us1": [
+"Moved Permanently",
+"301"
+],
+"us2": [
+"Moved Permanently",
+"301"
+]
+}
+},
+"http://www.dubaided.gov.ae/Arabic/Pages/default.aspx": {
+"countries": [
+"AE"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.e-guvernare.ro/Documente/Registrul%20National%20al%20Institutiilor%20Publice%20din%20Romania.pdf": {
+"countries": [
+"RO"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"ro1"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"ro1": true,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"ro1": [
+"Object moved",
+"302"
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.fsc.bg/en/": {
+"countries": [
+"BG"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"bg1"
+],
+"ok": {
+"bg1": false,
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"bg1": [
+"No route to host",
+null
+],
+"br1": [
+"No route to host",
+null
+],
+"de1": [
+"No route to host",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"No route to host",
+null
+],
+"sg1": [
+"No route to host",
+null
+],
+"uk1": [
+"No route to host",
+null
+],
+"us1": [
+"No route to host",
+null
+]
+}
+},
+"http://www.fsrc.gov.ag/": {
+"countries": [
+"AG"
+],
+"here": {
+"class": "http",
+"code": 403
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Forbidden",
+"403"
+],
+"de1": [
+"Forbidden",
+403
+],
+"in1": [
+"Forbidden",
+"403"
+],
+"jp1": [
+"Forbidden",
+"403"
+],
+"sg1": [
+"Forbidden",
+"403"
+],
+"uk1": [
+"Forbidden",
+"403"
+],
+"us1": [
+"Forbidden",
+"403"
+]
+}
+},
+"http://www.gov.pe.ca/corporations/index.php": {
+"countries": [
+"CA"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"ca1"
+],
+"ok": {
+"br1": false,
+"ca1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection refused",
+null
+],
+"ca1": [
+"Connection refused",
+null
+],
+"de1": [
+"Connection refused",
+null
+],
+"in1": [
+"Connection refused",
+null
+],
+"jp1": [
+"Connection refused",
+null
+],
+"sg1": [
+"Connection refused",
+null
+],
+"uk1": [
+"Connection refused",
+null
+],
+"us1": [
+"Connection refused",
+null
+]
+}
+},
+"http://www.jucap.ap.gov.br": {
+"countries": [
+"BR"
+],
+"here": {
+"class": "reset",
+"code": null
+},
+"local": [
+"br1"
+],
+"ok": {
+"br1": true,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Moved Permanently",
+"301"
+],
+"de1": [
+"Connection reset by peer",
+null
+],
+"in1": [
+"Connection reset by peer",
+null
+],
+"jp1": [
+"Connection reset by peer",
+null
+],
+"sg1": [
+"Connection reset by peer",
+null
+],
+"uk1": [
+"Connection reset by peer",
+null
+],
+"us1": [
+"Connection reset by peer",
+null
+]
+}
+},
+"http://www.jucema.ma.gov.br/home/": {
+"countries": [
+"BR"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"br1"
+],
+"ok": {
+"br1": true,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Moved Permanently",
+"301"
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.jucep.pb.gov.br/": {
+"countries": [
+"BR"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"br1"
+],
+"ok": {
+"br1": true,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": true
+},
+"raw": {
+"br1": [
+"Moved Permanently",
+"301"
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Moved Permanently",
+"301"
+]
+}
+},
+"http://www.jucepa.pa.gov.br/": {
+"countries": [
+"BR"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"br1"
+],
+"ok": {
+"br1": true,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Moved Permanently",
+"301"
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.jucern.rn.gov.br/": {
+"countries": [
+"BR"
+],
+"here": {
+"class": "other",
+"code": "[WinError 10051] A socket operation was attempted to an unreachable network"
+},
+"local": [
+"br1"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Service Unavailable",
+"503"
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.lbr.gov.lr/": {
+"countries": [
+"LR"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.mfin.hr/hr/registar": {
+"countries": [
+"HR"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.minfin.gov.by": {
+"countries": [
+"BY"
+],
+"here": {
+"class": "refused",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection refused",
+null
+],
+"de1": [
+"Connection refused",
+null
+],
+"in1": [
+"Connection refused",
+null
+],
+"jp1": [
+"Connection refused",
+null
+],
+"sg1": [
+"Connection refused",
+null
+],
+"uk1": [
+"Connection refused",
+null
+],
+"us1": [
+"Connection refused",
+null
+]
+}
+},
+"http://www.moc.gov.kh/en-us/": {
+"countries": [
+"KH"
+],
+"here": {
+"class": "http",
+"code": 403
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Forbidden",
+"403"
+],
+"de1": [
+"Forbidden",
+403
+],
+"in1": [
+"Forbidden",
+"403"
+],
+"jp1": [
+"Forbidden",
+"403"
+],
+"sg1": [
+"Forbidden",
+"403"
+],
+"uk1": [
+"Forbidden",
+"403"
+],
+"us1": [
+"Forbidden",
+"403"
+]
+}
+},
+"http://www.nhb.org.in/": {
+"countries": [
+"IN"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"in1",
+"in2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"in2": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"in2": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.ocr.gov.np/index.php/np/": {
+"countries": [
+"NP"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.registropublico.gob.ni/": {
+"countries": [
+"NI"
+],
+"here": {
+"class": "reset",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": true,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Moved Temporarily",
+"302"
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.rma.org.bt/": {
+"countries": [
+"BT"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.sebi.gov.in/sebiweb/": {
+"countries": [
+"IN"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"in1",
+"in2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"in2": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"No route to host",
+null
+],
+"de1": [
+"No route to host",
+null
+],
+"in1": [
+"No route to host",
+null
+],
+"in2": [
+"No route to host",
+null
+],
+"jp1": [
+"No route to host",
+null
+],
+"sg1": [
+"No route to host",
+null
+],
+"uk1": [
+"No route to host",
+null
+],
+"us1": [
+"No route to host",
+null
+]
+}
+},
+"http://www.servicepublic.gouv.sn/index.php/demarche_administrative/demarche/1/196": {
+"countries": [
+"SN"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.sudeban.gob.ve/": {
+"countries": [
+"VE"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": true,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": true
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Moved Temporarily",
+"302"
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Moved Temporarily",
+"302"
+]
+}
+},
+"http://www.wallis-et-futuna.pref.gouv.fr/Vos-demarches/Declaration-de-Societes": {
+"countries": [
+"WF"
+],
+"here": {
+"class": "reset",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Broken pipe",
+null
+],
+"de1": [
+"Broken pipe",
+null
+],
+"in1": [
+"Broken pipe",
+null
+],
+"jp1": [
+"Broken pipe",
+null
+],
+"sg1": [
+"Broken pipe",
+null
+],
+"uk1": [
+"Broken pipe",
+null
+],
+"us1": [
+"Broken pipe",
+null
+]
+}
+},
+"https://ahu.go.id/profil-pt": {
+"countries": [
+"ID"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"id1",
+"id2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"id1": true,
+"id2": true,
+"in1": false,
+"jp1": false,
+"sg1": true,
+"uk1": false,
+"us1": true
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"id1": [
+"OK",
+"200"
+],
+"id2": [
+"OK",
+"200"
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"OK",
+"200"
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"OK",
+"200"
+]
+}
+},
+"https://atv.gva.es/va/verificacion-documentos": {
+"countries": [
+"ES"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"es1",
+"es2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"es1": true,
+"es2": true,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": true,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"es1": [
+"X-Content-Type-Options: nosniff",
+"200"
+],
+"es2": [
+"X-Content-Type-Options: nosniff",
+"200"
+],
+"in1": [
+"No such device or address",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"X-Content-Type-Options: nosniff",
+"200"
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"https://banovac.mfin.hr/rnoprt/": {
+"countries": [
+"HR"
+],
+"here": {
+"class": "http",
+"code": 403
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Forbidden",
+"403"
+],
+"de1": [
+"Forbidden",
+403
+],
+"in1": [
+"Forbidden",
+"403"
+],
+"jp1": [
+"Forbidden",
+"403"
+],
+"sg1": [
+"Forbidden",
+"403"
+],
+"uk1": [
+"Forbidden",
+"403"
+],
+"us1": [
+"Forbidden",
+"403"
+]
+}
+},
+"https://businessfilings.sc.gov/BusinessFiling/Entity/Search": {
+"countries": [
+"US"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"us1",
+"us2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": true,
+"us2": true
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"OK",
+"200"
+],
+"us2": [
+"OK",
+"200"
+]
+}
+},
+"https://businesssearch.ohiosos.gov/": {
+"countries": [
+"US"
+],
+"here": {
+"class": "http",
+"code": 403
+},
+"local": [
+"us1",
+"us2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false,
+"us2": false
+},
+"raw": {
+"br1": [
+"Forbidden",
+"403"
+],
+"de1": [
+"Forbidden",
+403
+],
+"in1": [
+"Forbidden",
+"403"
+],
+"jp1": [
+"Forbidden",
+"403"
+],
+"sg1": [
+"Forbidden",
+"403"
+],
+"uk1": [
+"Forbidden",
+"403"
+],
+"us1": [
+"Forbidden",
+"403"
+],
+"us2": [
+"Forbidden",
+"403"
+]
+}
+},
+"https://data.gov.il/organization/ministry_of_justice": {
+"countries": [
+"IL"
+],
+"here": {
+"class": "http",
+"code": 403
+},
+"local": [
+"il1",
+"il2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"il1": false,
+"il2": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Forbidden",
+"403"
+],
+"de1": [
+"Forbidden",
+403
+],
+"il1": [
+"Forbidden",
+"403"
+],
+"il2": [
+"Forbidden",
+"403"
+],
+"in1": [
+"Forbidden",
+"403"
+],
+"jp1": [
+"Forbidden",
+"403"
+],
+"sg1": [
+"Forbidden",
+"403"
+],
+"uk1": [
+"Forbidden",
+"403"
+],
+"us1": [
+"Forbidden",
+"403"
+]
+}
+},
+"https://declaraciones.seniat.gob.ve/portal/page/portal/PORTAL_SENIAT": {
+"countries": [
+"VE"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"https://ded.uaq.ae/en/home.html": {
+"countries": [
+"AE"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"https://egovonline.gegov.gov.gh/RGDPortalWeb/portal/RGDHome/eghana.portal": {
+"countries": [
+"GH"
+],
+"here": {
+"class": "refused",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection refused",
+null
+],
+"de1": [
+"Connection refused",
+null
+],
+"in1": [
+"Connection refused",
+null
+],
+"jp1": [
+"Connection refused",
+null
+],
+"sg1": [
+"Connection refused",
+null
+],
+"uk1": [
+"Connection refused",
+null
+],
+"us1": [
+"Connection refused",
+null
+]
+}
+},
+"https://file.dos.pa.gov/search/business": {
+"countries": [
+"US"
+],
+"here": {
+"class": "http",
+"code": 403
+},
+"local": [
+"us1",
+"us2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false,
+"us2": false
+},
+"raw": {
+"br1": [
+"Forbidden",
+"403"
+],
+"de1": [
+"Forbidden",
+403
+],
+"in1": [
+"Forbidden",
+"403"
+],
+"jp1": [
+"Forbidden",
+"403"
+],
+"sg1": [
+"Forbidden",
+"403"
+],
+"uk1": [
+"Forbidden",
+"403"
+],
+"us1": [
+"<none>",
+"999"
+],
+"us2": [
+"<none>",
+"999"
+]
+}
+},
+"https://foscos.fssai.gov.in/": {
+"countries": [
+"IN"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"in1",
+"in2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"in2": true,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"in2": [
+"OK",
+"200"
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection reset by peer",
+null
+]
+}
+},
+"https://jucetins.to.gov.br/": {
+"countries": [
+"BR"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"br1"
+],
+"ok": {
+"br1": true,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Moved Permanently",
+"301"
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"https://kgd.gov.kz/en": {
+"countries": [
+"KZ"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"kz1"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"kz1": true,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"No route to host",
+null
+],
+"de1": [
+"No route to host",
+null
+],
+"in1": [
+"No route to host",
+null
+],
+"jp1": [
+"No route to host",
+null
+],
+"kz1": [
+"OK",
+"200"
+],
+"sg1": [
+"No route to host",
+null
+],
+"uk1": [
+"No route to host",
+null
+],
+"us1": [
+"No route to host",
+null
+]
+}
+},
+"https://mapping.ncua.gov/ResearchCreditUnion.aspx": {
+"countries": [
+"GU",
+"PR",
+"US",
+"VI"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"us1",
+"us2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": true,
+"us2": true
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"OK",
+"200"
+],
+"us2": [
+"OK",
+"200"
+]
+}
+},
+"https://mysociety.my/societies": {
+"countries": [
+"MY"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"https://quickstart.sos.nh.gov/online/Account/LandingPage": {
+"countries": [
+"US"
+],
+"here": {
+"class": "http",
+"code": 403
+},
+"local": [
+"us1",
+"us2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": true,
+"us2": true
+},
+"raw": {
+"br1": [
+"Forbidden",
+"403"
+],
+"de1": [
+"Forbidden",
+403
+],
+"in1": [
+"Forbidden",
+"403"
+],
+"jp1": [
+"Forbidden",
+"403"
+],
+"sg1": [
+"Forbidden",
+"403"
+],
+"uk1": [
+"Forbidden",
+"403"
+],
+"us1": [
+"Moved Temporarily",
+"302"
+],
+"us2": [
+"Moved Temporarily",
+"302"
+]
+}
+},
+"https://registration.telangana.gov.in/index.htm": {
+"countries": [
+"IN"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"in1",
+"in2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"in2": true,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"No such device or address",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"in2": [
+"OK",
+"200"
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"https://registri.uprava.hr/#!pravneOsobeKC": {
+"countries": [
+"HR"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"at1": false,
+"au1": false,
+"bg1": false,
+"br1": false,
+"ca1": false,
+"ch1": false,
+"ch2": false,
+"cy1": false,
+"de1": false,
+"de2": false,
+"de4": false,
+"es1": false,
+"es2": false,
+"fi1": false,
+"fr2": false,
+"hk1": false,
+"hu1": false,
+"id1": false,
+"id2": false,
+"il1": false,
+"il2": false,
+"in1": false,
+"in2": false,
+"ir1": false,
+"ir2": false,
+"ir3": false,
+"ir4": false,
+"ir5": false,
+"ir6": false,
+"ir7": false,
+"ir8": false,
+"it2": false,
+"jp1": false,
+"kz1": false,
+"md1": false,
+"nl1": false,
+"nl2": false,
+"pl2": false,
+"pt1": false,
+"ro1": false,
+"rs1": false,
+"ru1": false,
+"ru2": false,
+"ru3": false,
+"se1": false,
+"se2": false,
+"sg1": false,
+"si1": false,
+"tr1": false,
+"tr2": false,
+"ua1": false,
+"ua3": false,
+"uk1": false,
+"us1": false,
+"us2": false,
+"us3": false,
+"us4": false,
+"us5": false,
+"vn1": false
+},
+"raw": {
+"at1": [
+"Connection timed out",
+null
+],
+"au1": [
+"Connection timed out",
+null
+],
+"bg1": [
+"Connection timed out",
+null
+],
+"br1": [
+"Connection timed out",
+null
+],
+"ca1": [
+"Connection timed out",
+null
+],
+"ch1": [
+"Connection timed out",
+null
+],
+"ch2": [
+"Connection timed out",
+null
+],
+"cy1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"de2": [
+"Connection timed out",
+null
+],
+"de4": [
+"Connection timed out",
+null
+],
+"es1": [
+"Connection timed out",
+null
+],
+"es2": [
+"Connection timed out",
+null
+],
+"fi1": [
+"Connection timed out",
+null
+],
+"fr2": [
+"Connection timed out",
+null
+],
+"hk1": [
+"Connection timed out",
+null
+],
+"hu1": [
+"Connection timed out",
+null
+],
+"id1": [
+"Connection timed out",
+null
+],
+"id2": [
+"Connection timed out",
+null
+],
+"il1": [
+"Connection timed out",
+null
+],
+"il2": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"in2": [
+"Connection timed out",
+null
+],
+"ir1": [
+"Connection timed out",
+null
+],
+"ir2": [
+"Connection timed out",
+null
+],
+"ir3": [
+"Connection timed out",
+null
+],
+"ir4": [
+"Connection timed out",
+null
+],
+"ir5": [
+"Connection timed out",
+null
+],
+"ir6": [
+"Connection timed out",
+null
+],
+"ir7": [
+"Connection timed out",
+null
+],
+"ir8": [
+"Connection timed out",
+null
+],
+"it2": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"kz1": [
+"No such device or address",
+null
+],
+"md1": [
+"Connection timed out",
+null
+],
+"nl1": [
+"Connection timed out",
+null
+],
+"nl2": [
+"Connection timed out",
+null
+],
+"pl2": [
+"Connection timed out",
+null
+],
+"pt1": [
+"Connection timed out",
+null
+],
+"ro1": [
+"Connection timed out",
+null
+],
+"rs1": [
+"Connection timed out",
+null
+],
+"ru1": [
+"Connection timed out",
+null
+],
+"ru2": [
+"Connection timed out",
+null
+],
+"ru3": [
+"Connection timed out",
+null
+],
+"se1": [
+"Connection timed out",
+null
+],
+"se2": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"si1": [
+"Connection timed out",
+null
+],
+"tr1": [
+"Connection timed out",
+null
+],
+"tr2": [
+"Connection timed out",
+null
+],
+"ua1": [
+"Connection timed out",
+null
+],
+"ua3": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+],
+"us2": [
+"Connection timed out",
+null
+],
+"us3": [
+"Connection timed out",
+null
+],
+"us4": [
+"Connection timed out",
+null
+],
+"us5": [
+"Connection timed out",
+null
+],
+"vn1": [
+"Connection timed out",
+null
+]
+}
+},
+"https://rfs.mponline.gov.in/Portal/Services/FirmsAndSociety/Homenew.aspx": {
+"countries": [
+"IN"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"in1",
+"in2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"in2": true,
+"jp1": true,
+"sg1": true,
+"uk1": true,
+"us1": true
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"in2": [
+"OK",
+"200"
+],
+"jp1": [
+"OK",
+"200"
+],
+"sg1": [
+"OK",
+"200"
+],
+"uk1": [
+"OK",
+"200"
+],
+"us1": [
+"OK",
+"200"
+]
+}
+},
+"https://sbs.naic.org/solar-external-lookup/": {
+"countries": [
+"US"
+],
+"here": {
+"class": "http",
+"code": 403
+},
+"local": [
+"us1",
+"us2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false,
+"us2": false
+},
+"raw": {
+"br1": [
+"Forbidden",
+"403"
+],
+"de1": [
+"Forbidden",
+403
+],
+"in1": [
+"Forbidden",
+"403"
+],
+"jp1": [
+"Forbidden",
+"403"
+],
+"sg1": [
+"Forbidden",
+"403"
+],
+"uk1": [
+"Forbidden",
+"403"
+],
+"us1": [
+"Forbidden",
+"403"
+],
+"us2": [
+"Forbidden",
+"403"
+]
+}
+},
+"https://sccefile.scc.virginia.gov/Find/Business": {
+"countries": [
+"US"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"us1",
+"us2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false,
+"us2": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+],
+"us2": [
+"Connection timed out",
+null
+]
+}
+},
+"https://smips.moe.gov.my/utama.cfm?cari": {
+"countries": [
+"MY"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": null,
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"https://tnbear.tn.gov/ECommerce/FilingSearch.aspx": {
+"countries": [
+"US"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"us1",
+"us2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false,
+"us2": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+],
+"us2": [
+"Connection timed out",
+null
+]
+}
+},
+"https://tracuunnt.gdt.gov.vn/": {
+"countries": [
+"VN"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"vn1"
+],
+"ok": {
+"br1": true,
+"de1": true,
+"in1": false,
+"jp1": true,
+"sg1": true,
+"uk1": false,
+"us1": false,
+"vn1": true
+},
+"raw": {
+"br1": [
+"OK",
+"200"
+],
+"de1": [
+"OK",
+200
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"OK",
+"200"
+],
+"sg1": [
+"OK",
+"200"
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+],
+"vn1": [
+"OK",
+"200"
+]
+}
+},
+"https://www.acnc.gov.au/charity/charities": {
+"countries": [
+"AU"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"au1"
+],
+"ok": {
+"au1": false,
+"br1": true,
+"de1": false,
+"in1": false,
+"jp1": true,
+"sg1": true,
+"uk1": false,
+"us1": true
+},
+"raw": {
+"au1": [
+"Connection timed out",
+null
+],
+"br1": [
+"OK",
+"200"
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"OK",
+"200"
+],
+"sg1": [
+"OK",
+"200"
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"OK",
+"200"
+]
+}
+},
+"https://www.bon.com.na/": {
+"countries": [
+"NA"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": true,
+"de1": true,
+"in1": true,
+"jp1": true,
+"sg1": true,
+"uk1": true,
+"us1": true
+},
+"raw": {
+"br1": [
+"OK",
+"200"
+],
+"de1": [
+"OK",
+200
+],
+"in1": [
+"OK",
+"200"
+],
+"jp1": [
+"OK",
+"200"
+],
+"sg1": [
+"OK",
+"200"
+],
+"uk1": [
+"OK",
+"200"
+],
+"us1": [
+"OK",
+"200"
+]
+}
+},
+"https://www.bportugal.pt/en/page/list-institutions-statistical-purposes": {
+"countries": [
+"PT"
+],
+"here": {
+"class": "http",
+"code": 403
+},
+"local": [
+"pt1"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"pt1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Forbidden",
+"403"
+],
+"de1": [
+"Not Found",
+404
+],
+"in1": [
+"Forbidden",
+"403"
+],
+"jp1": [
+"Forbidden",
+"403"
+],
+"pt1": [
+"Not Found",
+"404"
+],
+"sg1": [
+"Forbidden",
+"403"
+],
+"uk1": [
+"Forbidden",
+"403"
+],
+"us1": [
+"Forbidden",
+"403"
+]
+}
+},
+"https://www.business.gov.bh/": {
+"countries": [
+"BH"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"https://www.cbar.az/home?language=en": {
+"countries": [
+"AZ"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": true,
+"in1": false,
+"jp1": true,
+"sg1": false,
+"uk1": true,
+"us1": true
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"OK",
+200
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"OK",
+"200"
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"OK",
+"200"
+],
+"us1": [
+"OK",
+"200"
+]
+}
+},
+"https://www.cbi.ir/simplelist/1462.aspx": {
+"countries": [
+"IR"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"ir1",
+"ir2"
+],
+"ok": {
+"br1": false,
+"de1": true,
+"in1": false,
+"ir1": true,
+"ir2": true,
+"jp1": false,
+"sg1": true,
+"uk1": false,
+"us1": true
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"OK",
+200
+],
+"in1": [
+"Connection timed out",
+null
+],
+"ir1": [
+"OK",
+"200"
+],
+"ir2": [
+"OK",
+"200"
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"OK",
+"200"
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"OK",
+"200"
+]
+}
+},
+"https://www.cbiraq.org/": {
+"countries": [
+"IQ"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"https://www.commerce.gov.mp/registrar": {
+"countries": [
+"MP"
+],
+"here": {
+"class": "http",
+"code": 403
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": true
+},
+"raw": {
+"br1": [
+"Broken pipe",
+null
+],
+"de1": [
+"Forbidden",
+403
+],
+"in1": [
+"Broken pipe",
+null
+],
+"jp1": [
+"Forbidden",
+"403"
+],
+"sg1": [
+"Broken pipe",
+null
+],
+"uk1": [
+"Forbidden",
+"403"
+],
+"us1": [
+"OK",
+"200"
+]
+}
+},
+"https://www.cssda.gov.cy/": {
+"countries": [
+"CY"
+],
+"here": {
+"class": "http",
+"code": 403
+},
+"local": [
+"cy1"
+],
+"ok": {
+"br1": true,
+"cy1": true,
+"de1": true,
+"in1": true,
+"jp1": true,
+"sg1": true,
+"uk1": true,
+"us1": true
+},
+"raw": {
+"br1": [
+"Moved Permanently",
+"301"
+],
+"cy1": [
+"Moved Permanently",
+"301"
+],
+"de1": [
+"Moved Permanently",
+301
+],
+"in1": [
+"Moved Permanently",
+"301"
+],
+"jp1": [
+"Moved Permanently",
+"301"
+],
+"sg1": [
+"Moved Permanently",
+"301"
+],
+"uk1": [
+"Moved Permanently",
+"301"
+],
+"us1": [
+"Moved Permanently",
+"301"
+]
+}
+},
+"https://www.dicgc.org.in/": {
+"countries": [
+"IN"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"in1",
+"in2"
+],
+"ok": {
+"br1": false,
+"de1": true,
+"in1": true,
+"in2": true,
+"jp1": true,
+"sg1": true,
+"uk1": true,
+"us1": true
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"OK",
+200
+],
+"in1": [
+"OK",
+"200"
+],
+"in2": [
+"OK",
+"200"
+],
+"jp1": [
+"OK",
+"200"
+],
+"sg1": [
+"OK",
+"200"
+],
+"uk1": [
+"OK",
+"200"
+],
+"us1": [
+"OK",
+"200"
+]
+}
+},
+"https://www.goldanddiamondpark.com/": {
+"countries": [
+"AE"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"https://www.gst.gov.in/": {
+"countries": [
+"IN"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"in1",
+"in2"
+],
+"ok": {
+"br1": false,
+"de1": true,
+"in1": false,
+"in2": true,
+"jp1": true,
+"sg1": true,
+"uk1": true,
+"us1": true
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"OK",
+200
+],
+"in1": [
+"Connection timed out",
+null
+],
+"in2": [
+"OK",
+"200"
+],
+"jp1": [
+"OK",
+"200"
+],
+"sg1": [
+"OK",
+"200"
+],
+"uk1": [
+"OK",
+"200"
+],
+"us1": [
+"OK",
+"200"
+]
+}
+},
+"https://www.guamtax.com/": {
+"countries": [
+"GU"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": true,
+"in1": false,
+"jp1": true,
+"sg1": true,
+"uk1": true,
+"us1": true
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Cache-Control: private",
+200
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Cache-Control: private",
+"200"
+],
+"sg1": [
+"Cache-Control: private",
+"200"
+],
+"uk1": [
+"Cache-Control: private",
+"200"
+],
+"us1": [
+"Cache-Control: private",
+"200"
+]
+}
+},
+"https://www.jucese.se.gov.br/": {
+"countries": [
+"BR"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"br1"
+],
+"ok": {
+"br1": true,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Moved Permanently",
+"301"
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"https://www.nbc.org.kh/english/index.php": {
+"countries": [
+"KH"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"https://www.nbrb.by/": {
+"countries": [
+"BY"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": true,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"OK",
+"200"
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"https://www.ojk.go.id/en/Default.aspx": {
+"countries": [
+"ID"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"id1",
+"id2"
+],
+"ok": {
+"br1": false,
+"de1": true,
+"id1": true,
+"id2": true,
+"in1": false,
+"jp1": true,
+"sg1": true,
+"uk1": true,
+"us1": true
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"OK",
+200
+],
+"id1": [
+"OK",
+"200"
+],
+"id2": [
+"OK",
+"200"
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"OK",
+"200"
+],
+"sg1": [
+"OK",
+"200"
+],
+"uk1": [
+"OK",
+"200"
+],
+"us1": [
+"OK",
+"200"
+]
+}
+},
+"https://www.roc.gov.bn/": {
+"countries": [
+"BN"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"https://www.saarland.de/4402.htm": {
+"countries": [
+"DE"
+],
+"here": {
+"class": "http",
+"code": 403
+},
+"local": [
+"de1",
+"de2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"de2": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Forbidden",
+"403"
+],
+"de1": [
+"Forbidden",
+403
+],
+"de2": [
+"Forbidden",
+"403"
+],
+"in1": [
+"Forbidden",
+"403"
+],
+"jp1": [
+"Forbidden",
+"403"
+],
+"sg1": [
+"Forbidden",
+"403"
+],
+"uk1": [
+"Forbidden",
+"403"
+],
+"us1": [
+"Forbidden",
+"403"
+]
+}
+},
+"https://www.sec.or.th/EN": {
+"countries": [
+"TH"
+],
+"here": {
+"class": "http",
+"code": 403
+},
+"local": [],
+"ok": {
+"br1": true,
+"de1": false,
+"in1": false,
+"jp1": true,
+"sg1": true,
+"uk1": false,
+"us1": true
+},
+"raw": {
+"br1": [
+"OK",
+"200"
+],
+"de1": [
+"Forbidden",
+403
+],
+"in1": [
+"Forbidden",
+"403"
+],
+"jp1": [
+"OK",
+"200"
+],
+"sg1": [
+"OK",
+"200"
+],
+"uk1": [
+"Forbidden",
+"403"
+],
+"us1": [
+"OK",
+"200"
+]
+}
+},
+"https://www.sib.gob.gt/web/sib/inicio": {
+"countries": [
+"GT"
+],
+"here": {
+"class": "http",
+"code": 403
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Forbidden",
+"403"
+],
+"de1": [
+"Forbidden",
+403
+],
+"in1": [
+"Forbidden",
+"403"
+],
+"jp1": [
+"Forbidden",
+"403"
+],
+"sg1": [
+"Forbidden",
+"403"
+],
+"uk1": [
+"Forbidden",
+"403"
+],
+"us1": [
+"Forbidden",
+"403"
+]
+}
+},
+"https://www.superbancos.gob.ec/bancos/": {
+"countries": [
+"EC"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": true,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": true
+},
+"raw": {
+"br1": [
+"OK",
+"200"
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"OK",
+"200"
+]
+}
+},
+"https://www.supercias.gob.ec/portalscvs/": {
+"countries": [
+"EC"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": true,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": true,
+"us1": true
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Found",
+302
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Found",
+"302"
+],
+"us1": [
+"Found",
+"302"
+]
+}
+},
+"https://www.superintendencia.gob.ni": {
+"countries": [
+"NI"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": true,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": true
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"OK",
+200
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"OK",
+"200"
+]
+}
+},
+"https://www.treasury.gov.cy/treasury/treasurynew.nsf/index_gr/index_gr?opendocument": {
+"countries": [
+"CY"
+],
+"here": {
+"class": "http",
+"code": 403
+},
+"local": [
+"cy1"
+],
+"ok": {
+"br1": true,
+"cy1": true,
+"de1": true,
+"in1": true,
+"jp1": true,
+"sg1": true,
+"uk1": true,
+"us1": true
+},
+"raw": {
+"br1": [
+"Moved Permanently",
+"301"
+],
+"cy1": [
+"Moved Permanently",
+"301"
+],
+"de1": [
+"Moved Permanently",
+301
+],
+"in1": [
+"Moved Permanently",
+"301"
+],
+"jp1": [
+"Moved Permanently",
+"301"
+],
+"sg1": [
+"Moved Permanently",
+"301"
+],
+"uk1": [
+"Moved Permanently",
+"301"
+],
+"us1": [
+"Moved Permanently",
+"301"
+]
+}
+},
+"http://ursb.go.ug/": {
+"countries": [
+"UG"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.afa.ad": {
+"countries": [
+"AD"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.agenciatributaria.es": {
+"countries": [
+"ES"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"es1",
+"es2"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"es1": false,
+"es2": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"es1": [
+"Connection timed out",
+null
+],
+"es2": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.bahamas.gov.bs": {
+"countries": [
+"BS"
+],
+"here": {
+"class": "http",
+"code": 403
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Forbidden",
+"403"
+],
+"de1": [
+"Forbidden",
+403
+],
+"in1": [
+"Forbidden",
+"403"
+],
+"jp1": [
+"Forbidden",
+"403"
+],
+"sg1": [
+"Forbidden",
+"403"
+],
+"uk1": [
+"Forbidden",
+"403"
+],
+"us1": [
+"Forbidden",
+"403"
+]
+}
+},
+"http://www.camaradirecta.com": {
+"countries": [
+"CO"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": true
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Moved Permanently",
+"301"
+]
+}
+},
+"http://www.ccamazonas.org.co": {
+"countries": [
+"CO"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": true,
+"de1": true,
+"in1": true,
+"jp1": true,
+"sg1": true,
+"uk1": true,
+"us1": true
+},
+"raw": {
+"br1": [
+"Moved Permanently",
+"301"
+],
+"de1": [
+"Moved Permanently",
+301
+],
+"in1": [
+"Moved Permanently",
+"301"
+],
+"jp1": [
+"Moved Permanently",
+"301"
+],
+"sg1": [
+"Moved Permanently",
+"301"
+],
+"uk1": [
+"Moved Permanently",
+"301"
+],
+"us1": [
+"Moved Permanently",
+"301"
+]
+}
+},
+"http://www.ccas.org.co": {
+"countries": [
+"CO"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.cccauca.org.co": {
+"countries": [
+"CO"
+],
+"here": {
+"class": "refused",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection refused",
+null
+],
+"in1": [
+"Connection refused",
+null
+],
+"jp1": [
+"Connection refused",
+null
+],
+"sg1": [
+"Connection refused",
+null
+],
+"uk1": [
+"Connection refused",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.cccucuta.org.co": {
+"countries": [
+"CO"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.ccoa.org.co": {
+"countries": [
+"CO"
+],
+"here": {
+"class": "refused",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection refused",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection refused",
+null
+],
+"sg1": [
+"Connection refused",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection refused",
+null
+]
+}
+},
+"http://www.cipc.co.za": {
+"countries": [
+"ZA"
+],
+"here": {
+"class": "refused",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection refused",
+null
+],
+"de1": [
+"Connection refused",
+null
+],
+"in1": [
+"Connection refused",
+null
+],
+"jp1": [
+"Connection refused",
+null
+],
+"sg1": [
+"Connection refused",
+null
+],
+"uk1": [
+"Connection refused",
+null
+],
+"us1": [
+"Connection refused",
+null
+]
+}
+},
+"http://www.crm.com.mk": {
+"countries": [
+"MK"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.dcip.gov.zw": {
+"countries": [
+"ZW"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.gov.sz/index.php?option=com_content&view=article&id=522": {
+"countries": [
+"SZ"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"http://www.juceal.al.gov.br": {
+"countries": [
+"BR"
+],
+"here": {
+"class": "timeout",
+"code": null
+},
+"local": [
+"br1"
+],
+"ok": {
+"br1": true,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": false,
+"us1": false
+},
+"raw": {
+"br1": [
+"Moved Permanently",
+"301"
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"Connection timed out",
+null
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+},
+"https://mddclicensing.middevon.gov.uk/PAforLalpacLIVE/1/LicensingActPremises/Search/350": {
+"countries": [
+"GB"
+],
+"here": {
+"class": "control"
+},
+"local": [
+"uk1"
+],
+"ok": {
+"br1": false,
+"de1": false,
+"in1": false,
+"jp1": false,
+"sg1": false,
+"uk1": true,
+"us1": false
+},
+"raw": {
+"br1": [
+"Connection timed out",
+null
+],
+"de1": [
+"Connection timed out",
+null
+],
+"in1": [
+"Connection timed out",
+null
+],
+"jp1": [
+"Connection timed out",
+null
+],
+"sg1": [
+"Connection timed out",
+null
+],
+"uk1": [
+"OK",
+"200"
+],
+"us1": [
+"Connection timed out",
+null
+]
+}
+}
+}

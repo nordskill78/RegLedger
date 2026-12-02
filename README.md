@@ -94,6 +94,7 @@ RegLedger reads and records. It does not score, weigh or issue verdicts — thos
 - `data/sanctions/samples/` — organisation-only sample files (real public designations, `# SAMPLE DATA` marked) so the tool works after `git clone`; `tools/sanctions.py` switches to full lists automatically once they are placed in `data/sanctions/`. Sources and reuse terms: `data/sanctions/SOURCE.md`.
 - `data/offshore/` — `SOURCE.md` points to the ICIJ Offshore Leaks Database CSV export (ODbL / CC BY-SA, cite ICIJ). The connector reports a missing dataset with a clear message.
 - `data/jurisdictions.csv` — the coverage registry (semicolon-separated, UTF-8).
+- `data/authorities/` — the GLEIF Registration Authorities List (1,138 registers, snapshot of 2026-10-05) with a reachability map: which register websites open from Portugal and which only from their own country. Reachability only, not verification of content; read `data/authorities/SOURCE.md` first.
 - `runs/` — your run files; ignored by git.
 
 ## Work plan

@@ -1,0 +1,3907 @@
+{
+"http://abr.business.gov.au/": {
+"class": "refused",
+"code": null
+},
+"http://addinter.service24.rlp.de/cgi-bin-inter/stiftung1.mbr/start": {
+"class": "http",
+"code": 403
+},
+"http://aka.gl/da/Virksomhed/GER/Find-virksomhed/Find-juridisk-enhed": {
+"class": "http",
+"code": 404
+},
+"http://apiguinee.gov.gn": {
+"class": "timeout",
+"code": null
+},
+"http://app.rnee.minpptrass.gob.ve/gestion/login.php": {
+"class": "dns",
+"code": null
+},
+"http://apps.sos.wv.gov/business/corporations/": {
+"class": "http",
+"code": 404
+},
+"http://asfromania.ro/en/supervision/registries/financial-instruments-and-investments": {
+"class": "http",
+"code": 404
+},
+"http://bankofsierraleone-centralbank.org/": {
+"class": "open",
+"code": 200
+},
+"http://bizreg.pravosudje.ba/": {
+"class": "open",
+"code": 200
+},
+"http://contribuyente.seniat.gob.ve/BuscaRif/BuscaRif.jsp": {
+"class": "http",
+"code": 403
+},
+"http://courtofalderney.gg/article/159208/Company-Registry": {
+"class": "open",
+"code": 200
+},
+"http://cr.justice.gov.lb/": {
+"class": "open",
+"code": 200
+},
+"http://dica.gov.mm.x-aas.net/": {
+"class": "dns",
+"code": null
+},
+"http://e-consultaruc.sunat.gob.pe/cl-ti-itmrconsruc/jcrS00Alias": {
+"class": "wall",
+"code": 200
+},
+"http://egov.sos.state.or.us/br/pkg_web_name_srch_inq.login": {
+"class": "timeout",
+"code": null
+},
+"http://egr.gov.by/egrn/index.jsp?language=en": {
+"class": "timeout",
+"code": null
+},
+"http://en.cairochamber.org.eg/": {
+"class": "open",
+"code": 200
+},
+"http://en.seo.ir": {
+"class": "timeout",
+"code": null
+},
+"http://fr.guichetunique.cd/": {
+"class": "dns",
+"code": null
+},
+"http://fujairahdirectory.com/": {
+"class": "open",
+"code": 200
+},
+"http://gcci.gy/members-of-gcci/": {
+"class": "http",
+"code": 404
+},
+"http://irc.gov.ua/en": {
+"class": "dns",
+"code": null
+},
+"http://ives.minv.sk/rez/registre/pages/start.aspx?type=ob": {
+"class": "http",
+"code": 503
+},
+"http://ives.minv.sk/rez/registre/pages/start.aspx?type=omp": {
+"class": "http",
+"code": 503
+},
+"http://ives.minv.sk/rez/registre/pages/start.aspx?type=po": {
+"class": "http",
+"code": 503
+},
+"http://ives.minv.sk/rez/registre/pages/start.aspx?type=ps": {
+"class": "http",
+"code": 503
+},
+"http://ives.minv.sk/rez/registre/pages/start.aspx?type=rnd": {
+"class": "http",
+"code": 503
+},
+"http://ives.minv.sk/rez/registre/pages/start.aspx?type=rnf": {
+"class": "http",
+"code": 503
+},
+"http://ives.minv.sk/rez/registre/pages/start.aspx?type=rno": {
+"class": "http",
+"code": 503
+},
+"http://juceac.acre.gov.br/": {
+"class": "dns",
+"code": null
+},
+"http://jucis.df.gov.br/": {
+"class": "timeout",
+"code": null
+},
+"http://kbopub.economie.fgov.be/kbopub/zoeknummerform.html?lang=en": {
+"class": "open",
+"code": 200
+},
+"http://mblsportal.sos.state.mn.us/": {
+"class": "timeout",
+"code": null
+},
+"http://minjust.gov.kg/?page_id=1009&lang=kg": {
+"class": "open",
+"code": 200
+},
+"http://minjust.uz/ru/interactive/registries/associations/": {
+"class": "open",
+"code": 200
+},
+"http://novascotia.ca/snsmr/access/business/registry-joint-stock-companies.asp": {
+"class": "open",
+"code": 200
+},
+"http://nunavutlegalregistries.ca/cr_index_en.shtml": {
+"class": "open",
+"code": 200
+},
+"http://nunavutlegalregistries.ca/sr_index_en.shtml": {
+"class": "open",
+"code": 200
+},
+"http://old.cnpf.md/en/start/": {
+"class": "dns",
+"code": null
+},
+"http://onapi.gob.do/": {
+"class": "open",
+"code": 200
+},
+"http://or.portor.hr/pretraga.htm": {
+"class": "refused",
+"code": null
+},
+"http://org.rdb.rw/": {
+"class": "http",
+"code": 421
+},
+"http://palaugov.org/office-of-the-attorney-general/": {
+"class": "open",
+"code": 200
+},
+"http://planinfoaccess.fsco.gov.on.ca/planaccess.aspx": {
+"class": "open",
+"code": 200
+},
+"http://receita.economia.gov.br/orientacao/tributaria/cadastros/cadastro-nacional-de-pessoas-juridicas-cnpj": {
+"class": "open",
+"code": 200
+},
+"http://registre.mci.gouv.ht/": {
+"class": "timeout",
+"code": null
+},
+"http://registro-publico.gob.pa": {
+"class": "timeout",
+"code": null
+},
+"http://registromercantil.gob.ec/index.php": {
+"class": "dns",
+"code": null
+},
+"http://reports.bulstat.bg:8081/bulstat-ireports/report.jsf?x_rpt=rpt1": {
+"class": "timeout",
+"code": null
+},
+"http://rondonia.ro.gov.br/jucer": {
+"class": "open",
+"code": 200
+},
+"http://sac.gencat.cat/sacgencat/AppJava/organismes.jsp": {
+"class": "open",
+"code": 200
+},
+"http://secrs.gov.ba/en/": {
+"class": "reset",
+"code": null
+},
+"http://sedd.ae/": {
+"class": "open",
+"code": 200
+},
+"http://sos.ri.gov/divisions/Business-Portal/": {
+"class": "open",
+"code": 200
+},
+"http://ssc.gov.vn/ssc/faces/en/enmenu/enpages_home": {
+"class": "http",
+"code": 404
+},
+"http://tasjeel.mot.gov.iq/en/index.html": {
+"class": "open",
+"code": 200
+},
+"http://tribunalcommerce.mr/": {
+"class": "dns",
+"code": null
+},
+"http://www.acbr.gov.af/": {
+"class": "dns",
+"code": null
+},
+"http://www.accessidaho.org/public/sos/corp/search.html": {
+"class": "dns",
+"code": null
+},
+"http://www.adilet.gov.kz/en/base": {
+"class": "open",
+"code": 200
+},
+"http://www.afip.gob.ar/sitio/externos/": {
+"class": "reset",
+"code": null
+},
+"http://www.afz.gov.ae/ar": {
+"class": "http",
+"code": 404
+},
+"http://www.ajpes.si/?language=english": {
+"class": "open",
+"code": 200
+},
+"http://www.allamkincstar.gov.hu/hu/ext/torzskonyv/2/": {
+"class": "http",
+"code": 404
+},
+"http://www.amf-france.org/en_US/Recherche-avancee.html?isSearch=true&LANGUAGE=en&subFormId=dij&formId=GECO&DOC_TYPE=BDIF&langSwitch=true": {
+"class": "open",
+"code": 200
+},
+"http://www.ammanchamber.org.jo/default_en.aspx?lang=en": {
+"class": "http",
+"code": 404
+},
+"http://www.apimali.gov.ml/index.php?page=api-guichet-unique": {
+"class": "http",
+"code": 404
+},
+"http://www.arubachamber.com/": {
+"class": "open",
+"code": 200
+},
+"http://www.asf.com.pt/NR/exeres/3DCB6032-0C4A-4F1E-95CA-1502D724C4C8.htm": {
+"class": "open",
+"code": 200
+},
+"http://www.banque-comores.km/": {
+"class": "open",
+"code": 200
+},
+"http://www.bcregistryservices.gov.bc.ca/bcreg/corppg/index.page": {
+"class": "open",
+"code": 200
+},
+"http://www.bcv.cv": {
+"class": "http",
+"code": 503
+},
+"http://www.bipa.na": {
+"class": "timeout",
+"code": null
+},
+"http://www.birosag.hu/allampolgaroknak/civil-szervezetek/civil-szervezetek-nevjegyzeke-kereses": {
+"class": "http",
+"code": 403
+},
+"http://www.bma.bm/investment/investment%20funds/SitePages/Authorised%20Funds.aspx": {
+"class": "open",
+"code": 200
+},
+"http://www.brra.bg/Default.ra": {
+"class": "open",
+"code": 200
+},
+"http://www.businessregistries.gov.to/": {
+"class": "wall",
+"code": 200
+},
+"http://www.caipo.gov.bb/site/index.php": {
+"class": "open",
+"code": 200
+},
+"http://www.ccaf.mc/en/": {
+"class": "open",
+"code": 200
+},
+"http://www.ccd.dj/": {
+"class": "open",
+"code": 200
+},
+"http://www.ccd.gov.jo/": {
+"class": "open",
+"code": 200
+},
+"http://www.ccibenin.org/": {
+"class": "open",
+"code": 200
+},
+"http://www.ccmmna.org.co/": {
+"class": "open",
+"code": 200
+},
+"http://www.cdegabon.com/": {
+"class": "dns",
+"code": null
+},
+"http://www.ceara.gov.br/": {
+"class": "http",
+"code": 403
+},
+"http://www.cepici.gouv.ci/en/": {
+"class": "http",
+"code": 307
+},
+"http://www.certidaoonline.juceb.ba.gov.br/certidao/publico/consultanireempresa": {
+"class": "dns",
+"code": null
+},
+"http://www.cidadao.gov.ao/VerPrestadorServico.aspx?id=233": {
+"class": "ssl",
+"lax": "http",
+"code": 404
+},
+"http://www.cipo.gov.vc": {
+"class": "open",
+"code": 200
+},
+"http://www.cma.rw": {
+"class": "open",
+"code": 200
+},
+"http://www.cmauganda.co.ug": {
+"class": "open",
+"code": 200
+},
+"http://www.cmvm.pt/en": {
+"class": "http",
+"code": 404
+},
+"http://www.cnr.gob.sv/registro-de-comercio/": {
+"class": "open",
+"code": 200
+},
+"http://www.comerc.ad/la-unitat-comerc": {
+"class": "open",
+"code": 200
+},
+"http://www.commercialregistry.ai/": {
+"class": "wall",
+"code": 200
+},
+"http://www.community.gov.yk.ca/corp/index.html": {
+"class": "wall",
+"code": 403
+},
+"http://www.companies.gov.nu/cms": {
+"class": "open",
+"code": 200
+},
+"http://www.companies.org.ls/": {
+"class": "open",
+"code": 200
+},
+"http://www.companiesoffice.gov.mb.ca/": {
+"class": "dns",
+"code": null
+},
+"http://www.concord-sots.ct.gov/CONCORD/online?sn=InquiryServlet&eid=99": {
+"class": "timeout",
+"code": null
+},
+"http://www.consob.it/web/consob-and-its-activities/investment-firms": {
+"class": "wall",
+"code": 200
+},
+"http://www.corporationscanada.ic.gc.ca/eic/site/cd-dgc.nsf/eng/home": {
+"class": "open",
+"code": 200
+},
+"http://www.cosumaf.org": {
+"class": "open",
+"code": 200
+},
+"http://www.covip.it/": {
+"class": "http",
+"code": 403
+},
+"http://www.crhov.rs/": {
+"class": "open",
+"code": 200
+},
+"http://www.cro.ie/": {
+"class": "wall",
+"code": 403
+},
+"http://www.csrc.gov.cn/csrc_en/index.shtml": {
+"class": "open",
+"code": 200
+},
+"http://www.cssf.lu/en/documentation/supervised-entities/": {
+"class": "http",
+"code": 404
+},
+"http://www.curacao-chamber.cw/services/registry/search-company": {
+"class": "http",
+"code": 404
+},
+"http://www.cysec.gov.cy/en-GB/home/": {
+"class": "open",
+"code": 200
+},
+"http://www.dafz.ae/en": {
+"class": "wall",
+"code": 200
+},
+"http://www.dawlati.gov.lb/directory": {
+"class": "open",
+"code": 200
+},
+"http://www.ded.rak.ae/en/Pages/default.aspx": {
+"class": "dns",
+"code": null
+},
+"http://www.deponet.uz/en": {
+"class": "dns",
+"code": null
+},
+"http://www.dgsfp.mineco.es/en/Paginas/Iniciocarrousel.aspx": {
+"class": "reset",
+"code": null
+},
+"http://www.doingbusinessinfujairah.com/fujairah-dept-industry-economy.htm": {
+"class": "dns",
+"code": null
+},
+"http://www.dos.ny.gov/corps/bus_entity_search.html": {
+"class": "reset",
+"code": null
+},
+"http://www.dubaided.gov.ae/Arabic/Pages/default.aspx": {
+"class": "timeout",
+"code": null
+},
+"http://www.e-cegjegyzek.hu/index.html": {
+"class": "open",
+"code": 200
+},
+"http://www.e-guvernare.ro/Documente/Registrul%20National%20al%20Institutiilor%20Publice%20din%20Romania.pdf": {
+"class": "timeout",
+"code": null
+},
+"http://www.ecuadorencifras.gob.ec/sistema-integrado-de-consultas-redatam/": {
+"class": "open",
+"code": 200
+},
+"http://www.egazette.nic.in/": {
+"class": "dns",
+"code": null
+},
+"http://www.egov.sc/Business/Licenses.aspx": {
+"class": "http",
+"code": 404
+},
+"http://www.fi.ee/index.php?id=769": {
+"class": "open",
+"code": 200
+},
+"http://www.fi.se/Folder-EN/Startpage/": {
+"class": "open",
+"code": 200
+},
+"http://www.frc.mn/?locale=en": {
+"class": "open",
+"code": 200
+},
+"http://www.fsaseychelles.sc/": {
+"class": "open",
+"code": 200
+},
+"http://www.fsc.bg/en/": {
+"class": "timeout",
+"code": null
+},
+"http://www.fsc.gov.bb/index.php/en/": {
+"class": "open",
+"code": 200
+},
+"http://www.fsc.org.ai/": {
+"class": "open",
+"code": 200
+},
+"http://www.fscjamaica.org/": {
+"class": "open",
+"code": 200
+},
+"http://www.fscmontserrat.org/": {
+"class": "open",
+"code": 200
+},
+"http://www.fsrc.gov.ag/": {
+"class": "http",
+"code": 403
+},
+"http://www.fsrc.kn/": {
+"class": "http",
+"code": 404
+},
+"http://www.gov.gd/departments/supreme_court_registry.html": {
+"class": "http",
+"code": 404
+},
+"http://www.gov.im/ded/companies/companiesregistry.xml": {
+"class": "open",
+"code": 200
+},
+"http://www.gov.pe.ca/corporations/index.php": {
+"class": "timeout",
+"code": null
+},
+"http://www.gsxt.gov.cn/index.html": {
+"class": "http",
+"code": 521
+},
+"http://www.guernseyregistry.com/": {
+"class": "open",
+"code": 200
+},
+"http://www.hacienda.cl/english.html": {
+"class": "http",
+"code": 404
+},
+"http://www.hcmc.gr/en_US/web/portal/foreis": {
+"class": "open",
+"code": 200
+},
+"http://www.hfza.ae/en-us/": {
+"class": "http",
+"code": 404
+},
+"http://www.ifsca.gov.in/": {
+"class": "open",
+"code": 200
+},
+"http://www.indicepa.gov.it/": {
+"class": "open",
+"code": 200
+},
+"http://www.institucional.jucesp.sp.gov.br/": {
+"class": "ssl",
+"lax": "open",
+"code": 200
+},
+"http://www.irn.mj.pt/IRN/sections/inicio": {
+"class": "open",
+"code": 200
+},
+"http://www.jerseyfsc.org/registry/": {
+"class": "wall",
+"code": 403
+},
+"http://www.jucap.ap.gov.br": {
+"class": "reset",
+"code": null
+},
+"http://www.jucea.am.gov.br/pagina/links-e-servicos/": {
+"class": "http",
+"code": 404
+},
+"http://www.juceg.go.gov.br/": {
+"class": "open",
+"code": 200
+},
+"http://www.jucema.ma.gov.br/home/": {
+"class": "timeout",
+"code": null
+},
+"http://www.jucemat.mt.gov.br/": {
+"class": "open",
+"code": 200
+},
+"http://www.jucemg.mg.gov.br/ibr/inicio": {
+"class": "http",
+"code": 404
+},
+"http://www.jucep.pb.gov.br/": {
+"class": "timeout",
+"code": null
+},
+"http://www.jucepa.pa.gov.br/": {
+"class": "timeout",
+"code": null
+},
+"http://www.jucepe.pe.gov.br/jucepe.asp?pag=servicos.asp&item=servicosConsulta": {
+"class": "open",
+"code": 200
+},
+"http://www.jucepi.pi.gov.br/index.php": {
+"class": "open",
+"code": 200
+},
+"http://www.jucergs.rs.gov.br/index.asp#": {
+"class": "open",
+"code": 200
+},
+"http://www.jucerja.rj.gov.br/": {
+"class": "open",
+"code": 200
+},
+"http://www.jucern.rn.gov.br/": {
+"class": "other",
+"code": "[WinError 10051] A socket operation was attempted to an unreachable network"
+},
+"http://www.jucerr.rr.gov.br/": {
+"class": "open",
+"code": 200
+},
+"http://www.jucesc.sc.gov.br/": {
+"class": "open",
+"code": 200
+},
+"http://www.juntacomercial.pr.gov.br/modules/inscrit_quest/formulario.php?codigo=9": {
+"class": "http",
+"code": 404
+},
+"http://www.just.ro/en/registrul-national-ong/": {
+"class": "http",
+"code": 404
+},
+"http://www.justice.gouv.ne/?q=node/103": {
+"class": "open",
+"code": 200
+},
+"http://www.justice.gov.il/En/Units/IsraeliCorporations/Pages/default.aspx": {
+"class": "ssl",
+"lax": "ssl",
+"code": null
+},
+"http://www.komvp.gov.ba/site/index.php/en/": {
+"class": "open",
+"code": 200
+},
+"http://www.kuwaitchamber.org.kw/echamber/website/index.jsp#": {
+"class": "http",
+"code": 307
+},
+"http://www.lautorite.qc.ca/": {
+"class": "wall",
+"code": 403
+},
+"http://www.lb.lt/markets_in_financial_instruments": {
+"class": "wall",
+"code": 403
+},
+"http://www.lbr.gov.lr/": {
+"class": "timeout",
+"code": null
+},
+"http://www.legilux.public.lu/": {
+"class": "open",
+"code": 200
+},
+"http://www.mas.gov.sg/": {
+"class": "open",
+"code": 200
+},
+"http://www.mca.gov.in/MCA21/": {
+"class": "wall",
+"code": 403
+},
+"http://www.mcit.gov.cy/mcit/drcor/drcor.nsf/index_en/index_en?OpenDocument": {
+"class": "http",
+"code": 404
+},
+"http://www.me.bf/en": {
+"class": "open",
+"code": 200
+},
+"http://www.mfin.hr/hr/registar": {
+"class": "timeout",
+"code": null
+},
+"http://www.mfinante.ro/agentinume.html?pagina=domenii": {
+"class": "open",
+"code": 200
+},
+"http://www.mic.gov.py/mic/w/inicio.php": {
+"class": "http",
+"code": 404
+},
+"http://www.minfin.gov.by": {
+"class": "refused",
+"code": null
+},
+"http://www.mne.gov.ps/compreg.aspx?lng=1&tabindex=100": {
+"class": "open",
+"code": 200
+},
+"http://www.moc.gov.kh/en-us/": {
+"class": "http",
+"code": 403
+},
+"http://www.moic.gov.la/": {
+"class": "open",
+"code": 200
+},
+"http://www.moit.gov.ye/moit/": {
+"class": "http",
+"code": 404
+},
+"http://www.moj.gov.gm/companies": {
+"class": "ssl",
+"lax": "open",
+"code": 200
+},
+"http://www.mot.gov.et/business-registration": {
+"class": "http",
+"code": 404
+},
+"http://www.nbs.sk/en/statistics/financial-institutions/money-market-funds-and-investment-funds/list-of-investment-funds": {
+"class": "open",
+"code": 200
+},
+"http://www.nhb.org.in/": {
+"class": "timeout",
+"code": null
+},
+"http://www.oak-bv.admin.ch": {
+"class": "open",
+"code": 200
+},
+"http://www.oarg.gov.sl/business-registry.php": {
+"class": "http",
+"code": 500
+},
+"http://www.obs-industrie.sn/menuang/liste%20of%20entreprise.htm#": {
+"class": "dns",
+"code": null
+},
+"http://www.ocr.gov.np/index.php/np/": {
+"class": "timeout",
+"code": null
+},
+"http://www.oera.li/hrweb/ger/firmensuche_afj.htm": {
+"class": "ssl",
+"lax": "ssl",
+"code": null
+},
+"http://www.ompic.org.ma/en/content/about-rcc": {
+"class": "open",
+"code": 200
+},
+"http://www.one.cu/ryc_reeup.htm": {
+"class": "dns",
+"code": null
+},
+"http://www.oric.gov.au/": {
+"class": "open",
+"code": 200
+},
+"http://www.orsr.sk/Default.asp?lan=en": {
+"class": "open",
+"code": 200
+},
+"http://www.oscr.org.uk/": {
+"class": "open",
+"code": 200
+},
+"http://www.portaldogoverno.gov.mz/por/Empresas/Registos/Registo-de-Sociedades": {
+"class": "http",
+"code": 404
+},
+"http://www.prh.fi/en/kaupparekisteri.html": {
+"class": "open",
+"code": 200
+},
+"http://www.protodikeio-ath.gr/opencms_prot/opencms/ProtSite/": {
+"class": "http",
+"code": 404
+},
+"http://www.qkr.gov.al/home/": {
+"class": "dns",
+"code": null
+},
+"http://www.rci.gouv.mc/rc/": {
+"class": "open",
+"code": 200
+},
+"http://www.rcsmada.mg": {
+"class": "open",
+"code": 200
+},
+"http://www.registromercantil.gob.gt": {
+"class": "http",
+"code": 307
+},
+"http://www.registropublico.gob.ni/": {
+"class": "reset",
+"code": null
+},
+"http://www.registrucentras.lt/jar/index_en.php": {
+"class": "open",
+"code": 200
+},
+"http://www.reservebank.to/": {
+"class": "open",
+"code": 200
+},
+"http://www.rma.org.bt/": {
+"class": "timeout",
+"code": null
+},
+"http://www.rmc.es/Home.aspx": {
+"class": "open",
+"code": 200
+},
+"http://www.rnpdigital.com/": {
+"class": "open",
+"code": 200
+},
+"http://www.rocip.gov.lc/stlucia/": {
+"class": "http",
+"code": 404
+},
+"http://www.ropfic.org/": {
+"class": "open",
+"code": 200
+},
+"http://www.rp.landbw.de/stvz/apex/f?p=110:1:0:NO:::P1_RP:TUE": {
+"class": "ssl",
+"lax": "http",
+"code": 302
+},
+"http://www.rp.landbw.de/stvz/apex/f?p=110:1::NO:::P1_RP:FRE": {
+"class": "ssl",
+"lax": "http",
+"code": 302
+},
+"http://www.rp.landbw.de/stvz/apex/f?p=110:1::NO:::P1_RP:KAR": {
+"class": "ssl",
+"lax": "http",
+"code": 302
+},
+"http://www.rp.landbw.de/stvz/apex/f?p=110:1::NO:::P1_RP:STU": {
+"class": "ssl",
+"lax": "http",
+"code": 302
+},
+"http://www.saif-zone.com/en/Pages/default.aspx": {
+"class": "http",
+"code": 404
+},
+"http://www.saintluciaifc.com/": {
+"class": "open",
+"code": 200
+},
+"http://www.scfms.sy/": {
+"class": "open",
+"code": 200
+},
+"http://www.sebi.gov.in/sebiweb/": {
+"class": "timeout",
+"code": null
+},
+"http://www.sec.gov.rs/index.php/en/public-registers-of-information/register-of-investment-funds": {
+"class": "open",
+"code": 200
+},
+"http://www.seg-social.pt/inicio": {
+"class": "open",
+"code": 200
+},
+"http://www.servicealberta.com/731.cfm": {
+"class": "open",
+"code": 200
+},
+"http://www.servicenl.gov.nl.ca/registries/companies.html": {
+"class": "http",
+"code": 500
+},
+"http://www.servicepublic.gouv.sn/index.php/demarche_administrative/demarche/1/196": {
+"class": "timeout",
+"code": null
+},
+"http://www.sfc.hk/web/EN/regulatory-functions/products/product-authorization/list-of-investment-products.html": {
+"class": "open",
+"code": 200
+},
+"http://www.sharjah.gov.ae/BusinessDirectory/Index": {
+"class": "http",
+"code": 404
+},
+"http://www.skraseting.fo/en/companies/search-companies/": {
+"class": "open",
+"code": 200
+},
+"http://www.snb.ca/e/6000/6600e.asp": {
+"class": "wall",
+"code": 403
+},
+"http://www.sos.alabama.gov/vb/inquiry/inquiry.aspx?area=Business%20Entity": {
+"class": "open",
+"code": 200
+},
+"http://www.sos.arkansas.gov/corps/search_all.php": {
+"class": "http",
+"code": 405
+},
+"http://www.sos.iowa.gov/search/business": {
+"class": "open",
+"code": 200
+},
+"http://www.stiftungen.bayern.de/": {
+"class": "open",
+"code": 200
+},
+"http://www.sudeban.gob.ve/": {
+"class": "timeout",
+"code": null
+},
+"http://www.sunbiz.org/": {
+"class": "wall",
+"code": 403
+},
+"http://www.tfiic.org/en/Home": {
+"class": "open",
+"code": 200
+},
+"http://www.thepensionsregulator.gov.uk/": {
+"class": "open",
+"code": 200
+},
+"http://www.trade.gov.mv/": {
+"class": "open",
+"code": 200
+},
+"http://www.uaqchamber.ae/": {
+"class": "open",
+"code": 200
+},
+"http://www.wallis-et-futuna.pref.gouv.fr/Vos-demarches/Declaration-de-Societes": {
+"class": "reset",
+"code": null
+},
+"http://www.zrsr.sk/zr_om.aspx": {
+"class": "http",
+"code": 404
+},
+"http://www1.touki.or.jp/": {
+"class": "open",
+"code": 200
+},
+"http://wwwinfo.mfcr.cz/ares/ares_es.html.en": {
+"class": "dns",
+"code": null
+},
+"https://abipco.gov.ag/": {
+"class": "open",
+"code": 200
+},
+"https://acpr.banque-france.fr/": {
+"class": "open",
+"code": 200
+},
+"https://added.gov.ae/": {
+"class": "open",
+"code": 200
+},
+"https://adviserinfo.sec.gov/firm": {
+"class": "open",
+"code": 200
+},
+"https://afsa.aifc.kz/": {
+"class": "open",
+"code": 200
+},
+"https://agr.illinois.gov/": {
+"class": "open",
+"code": 200
+},
+"https://ahu.go.id/profil-pt": {
+"class": "timeout",
+"code": null
+},
+"https://amc.gov.ae/": {
+"class": "open",
+"code": 200
+},
+"https://amf.gov.al/": {
+"class": "open",
+"code": 200
+},
+"https://ancfz.ae/": {
+"class": "open",
+"code": 200
+},
+"https://andoz.tj/": {
+"class": "open",
+"code": 200
+},
+"https://annuaire-entreprises.data.gouv.fr/": {
+"class": "wall",
+"code": 200
+},
+"https://apl.cnb.cz/apljerrsdad/JERRS.WEB07.INTRO_PAGE?p_lang=en": {
+"class": "open",
+"code": 200
+},
+"https://apli.bizkaia.net/bizkaibai/castellano/aldundia/ogasuna/Certificados/caConsultaCertificados.asp": {
+"class": "ssl",
+"lax": "open",
+"code": 200
+},
+"https://app.mt.gov/bes/": {
+"class": "http",
+"code": 404
+},
+"https://app.sos.ky.gov/ftsearch/": {
+"class": "dns",
+"code": null
+},
+"https://apps.cra-arc.gc.ca/ebci/hacc/srch/pub/dsplyBscSrch?request_locale=en": {
+"class": "open",
+"code": 200
+},
+"https://apps.ilsos.gov/businessentitysearch/": {
+"class": "wall",
+"code": 403
+},
+"https://apps.nd.gov/sc/busnsrch/busnSearch.htm": {
+"class": "open",
+"code": 200
+},
+"https://arbk.rks-gov.net/": {
+"class": "open",
+"code": 200
+},
+"https://ariregister.rik.ee/index.py?lang=eng": {
+"class": "http",
+"code": 404
+},
+"https://asc.ca/": {
+"class": "open",
+"code": 200
+},
+"https://asociacions.xunta.gal/consulta-asociacions/?locale=gl": {
+"class": "open",
+"code": 200
+},
+"https://attestation.tax.gov.ma/attestations/verifAttest.htm": {
+"class": "open",
+"code": 200
+},
+"https://atv.gva.es/va/verificacion-documentos": {
+"class": "timeout",
+"code": null
+},
+"https://azsos.gov/business/partnerships": {
+"class": "wall",
+"code": 403
+},
+"https://bank.gov.ua/en/": {
+"class": "open",
+"code": 200
+},
+"https://bankingboard.gov.fm/index.html": {
+"class": "open",
+"code": 200
+},
+"https://bankofguyana.org.gy/bog/": {
+"class": "open",
+"code": 200
+},
+"https://banks.data.fdic.gov/bankfind-suite/bankfind": {
+"class": "open",
+"code": 200
+},
+"https://banovac.mfin.hr/rnoprt/": {
+"class": "http",
+"code": 403
+},
+"https://banque-centrale.dj/": {
+"class": "open",
+"code": 200
+},
+"https://bccar.bz/": {
+"class": "open",
+"code": 200
+},
+"https://bcstp.st/": {
+"class": "open",
+"code": 200
+},
+"https://bnrs.dti.gov.ph/search": {
+"class": "open",
+"code": 200
+},
+"https://boj.org.jm/": {
+"class": "open",
+"code": 200
+},
+"https://bqk-kos.org/?lang=en": {
+"class": "open",
+"code": 200
+},
+"https://bsd.sos.in.gov/publicbusinesssearch": {
+"class": "open",
+"code": 202
+},
+"https://bsd.sos.mo.gov/BusinessEntity/BESearch.aspx?SearchType=0": {
+"class": "open",
+"code": 200
+},
+"https://businessfilings.sc.gov/BusinessFiling/Entity/Search": {
+"class": "timeout",
+"code": null
+},
+"https://businesssearch.ohiosos.gov/": {
+"class": "http",
+"code": 403
+},
+"https://businesssearch.sos.ca.gov/": {
+"class": "dns",
+"code": null
+},
+"https://caboverde.eregulations.org/show-step.asp?mid=6&rid=13&sno=66&l=en": {
+"class": "http",
+"code": 500
+},
+"https://cbl.gov.ly/en/": {
+"class": "open",
+"code": 200
+},
+"https://cbls.economy.gov.ae/Search_By_BN.aspx": {
+"class": "dns",
+"code": null
+},
+"https://cbos.gov.sd/en": {
+"class": "open",
+"code": 200
+},
+"https://cbu.uz/en/": {
+"class": "open",
+"code": 200
+},
+"https://ccichonduras.org/registro-mercantil/": {
+"class": "open",
+"code": 200
+},
+"https://cda.gov.ph/": {
+"class": "open",
+"code": 200
+},
+"https://certidaodigital.jucems.ms.gov.br/": {
+"class": "dns",
+"code": null
+},
+"https://cfegb.com/": {
+"class": "open",
+"code": 200
+},
+"https://charitycommissioner.je/": {
+"class": "open",
+"code": 200
+},
+"https://charportal.dca.njoag.gov/Charity-Registration/CHR-Public-Search-Page/": {
+"class": "open",
+"code": 200
+},
+"https://citizen.bmi.gv.at/at.gv.bmi.fnsweb-p/par/public/Parteienregister": {
+"class": "open",
+"code": 200
+},
+"https://citizen.bmi.gv.at/at.gv.bmi.fnsweb-p/zvn/public/Registerauszug": {
+"class": "open",
+"code": 200
+},
+"https://cma.gov.om/": {
+"class": "ssl",
+"lax": "open",
+"code": 200
+},
+"https://cofs.lara.state.mi.us/SearchApi/Search/Search": {
+"class": "ssl",
+"lax": "ssl",
+"code": null
+},
+"https://companies-register.companiesoffice.govt.nz/": {
+"class": "open",
+"code": 200
+},
+"https://companies.govmu.org/Pages/default.aspx": {
+"class": "open",
+"code": 200
+},
+"https://coopsboard.org/downloads/": {
+"class": "wall",
+"code": 403
+},
+"https://coraweb.sos.la.gov/CommercialSearch/CommercialSearch.aspx": {
+"class": "wall",
+"code": 200
+},
+"https://corp.delaware.gov/": {
+"class": "open",
+"code": 200
+},
+"https://corp.sec.state.ma.us/corpweb/CorpSearch/CorpSearch.aspx": {
+"class": "wall",
+"code": 200
+},
+"https://corp.sos.ms.gov/corp/portal/c/page/corpBusinessIdSearch/portal.aspx?#clear=1": {
+"class": "open",
+"code": 200
+},
+"https://creativecity.ae/": {
+"class": "open",
+"code": 200
+},
+"https://cud.texas.gov/": {
+"class": "open",
+"code": 200
+},
+"https://cvo.gov.mt/Organisations/Directory": {
+"class": "http",
+"code": 404
+},
+"https://dab.gov.af/index.php/Licensed-Finacial-Institutions": {
+"class": "http",
+"code": 404
+},
+"https://dangkykinhdoanh.gov.vn/en/Pages/default.aspx": {
+"class": "open",
+"code": 200
+},
+"https://danishbusinessauthority.dk/": {
+"class": "open",
+"code": 200
+},
+"https://dart.fss.or.kr/main.do": {
+"class": "open",
+"code": 200
+},
+"https://data.gov.il/organization/ministry_of_justice": {
+"class": "http",
+"code": 403
+},
+"https://data.inpi.fr/": {
+"class": "wall",
+"code": 403
+},
+"https://dcra.dc.gov/page/corporations-division": {
+"class": "open",
+"code": 200
+},
+"https://dda.gov.ae/dda-services/registration-licencing-services/axs-government-services/": {
+"class": "http",
+"code": 404
+},
+"https://declaraciones.seniat.gob.ve/portal/page/portal/PORTAL_SENIAT": {
+"class": "timeout",
+"code": null
+},
+"https://ded.uaq.ae/en/home.html": {
+"class": "timeout",
+"code": null
+},
+"https://dhareeba.gov.qa/en/certificate_validation": {
+"class": "open",
+"code": 200
+},
+"https://diacedu.ae/": {
+"class": "open",
+"code": 200
+},
+"https://dic.ae/": {
+"class": "open",
+"code": 200
+},
+"https://direct.sos.state.tx.us/acct/acct-login.asp": {
+"class": "open",
+"code": 200
+},
+"https://disclose-register.companiesoffice.govt.nz/": {
+"class": "open",
+"code": 200
+},
+"https://dkp.ae/": {
+"class": "open",
+"code": 200
+},
+"https://dmc.ae/": {
+"class": "open",
+"code": 200
+},
+"https://dpc.ae/": {
+"class": "open",
+"code": 200
+},
+"https://dsp.ae/": {
+"class": "open",
+"code": 200
+},
+"https://dubaidesigndistrict.com/": {
+"class": "open",
+"code": 200
+},
+"https://dubaihumanitarian.ae/": {
+"class": "open",
+"code": 200
+},
+"https://dubaiindustrialcity.ae/": {
+"class": "open",
+"code": 200
+},
+"https://dubaimaritimecity.com/": {
+"class": "open",
+"code": 200
+},
+"https://dubaioutsourcecity.ae/": {
+"class": "open",
+"code": 200
+},
+"https://dubaistudiocity.ae/": {
+"class": "open",
+"code": 200
+},
+"https://e-justice.europa.eu/topics/registers-business-insolvency-land/business-registers-search-company-eu_en": {
+"class": "open",
+"code": 200
+},
+"https://e-s.araba.eus/wps/portal/ConsultaCove_es": {
+"class": "open",
+"code": 200
+},
+"https://e.fbr.gov.pk/esbn/Verification": {
+"class": "wall",
+"code": 200
+},
+"https://ecorp.azcc.gov/EntitySearch/Index": {
+"class": "open",
+"code": 200
+},
+"https://ecorp.sos.ga.gov/BusinessSearch": {
+"class": "wall",
+"code": 403
+},
+"https://egov.maryland.gov/BusinessExpress/EntitySearch": {
+"class": "open",
+"code": 200
+},
+"https://egovonline.gegov.gov.gh/RGDPortalWeb/portal/RGDHome/eghana.portal": {
+"class": "refused",
+"code": null
+},
+"https://ekrs.ms.gov.pl/web/wyszukiwarka-krs/strona-glowna": {
+"class": "wall",
+"code": 200
+},
+"https://emmiugyfelszolgalat.gov.hu/egyhazak/egyhazi-nyilvantartassal": {
+"class": "dns",
+"code": null
+},
+"https://en.fme.is/supervision/": {
+"class": "http",
+"code": 404
+},
+"https://en.investburundi.bi/": {
+"class": "dns",
+"code": null
+},
+"https://english.cby-ye.com/": {
+"class": "open",
+"code": 200
+},
+"https://eservices.ajmanded.ae/en/Entities/CreateByAnon?sar=cengzdExOVhN2DsNqDEzC9lgUlh0pR6dDJWiws1WM%2fzl1zrbDVDHpEduEzcQrreFfksyp9v%2bY1s9ztQxlmDEF4tfDMNq%2bcFV0Z6yehuD9GdE6GSFtlmayV6ndlaawXmg92t51mRey%2b9VzlfCaLkM38sn0eRFtLtAQftk2KF96i00BFkFfU9A3HjPE%2bN9vgILNp8FdWl5fqrUT7B7NZVhEuJD%2fYwrQjsiu2JrmrOP3L0TGjq2pcw8KDpa1hDc8ilru3jMvHRUTVMWPlPz4qP8chqfrC%2f0vlOIR9%2fNzVXvzl8%3d": {
+"class": "open",
+"code": 200
+},
+"https://eservices.mas.gov.sg/opera/": {
+"class": "open",
+"code": 200
+},
+"https://eservices.qfc.qa/qfcpublicregister/publicregister.aspx": {
+"class": "open",
+"code": 200
+},
+"https://esos.nv.gov/EntitySearch/OnlineEntitySearch": {
+"class": "wall",
+"code": 200
+},
+"https://etax2.mef.gob.pa/etax2web/Login.aspx": {
+"class": "open",
+"code": 200
+},
+"https://evang.at/service/adressen/pfarrgemeinden/a-bis-z/": {
+"class": "open",
+"code": 200
+},
+"https://file.dos.pa.gov/search/business": {
+"class": "http",
+"code": 403
+},
+"https://finance.belgium.be/en/control-financial-instruments-and-institutions/compliance/collective-investment-undertaking": {
+"class": "open",
+"code": 200
+},
+"https://finances.gouv.tg/": {
+"class": "open",
+"code": 200
+},
+"https://findbiz.nat.gov.tw/fts/query/QueryBar/queryInit.do?request_locale=en": {
+"class": "wall",
+"code": 403
+},
+"https://firgraf.oh.gov.hu/intezmenyi-adatok/": {
+"class": "open",
+"code": 200
+},
+"https://foscos.fssai.gov.in/": {
+"class": "timeout",
+"code": null
+},
+"https://fra.gov.eg/": {
+"class": "open",
+"code": 200
+},
+"https://fsa.gov.kg/#/home": {
+"class": "open",
+"code": 200
+},
+"https://fsrastlucia.org/": {
+"class": "open",
+"code": 200
+},
+"https://fsu.gov.dm/": {
+"class": "open",
+"code": 200
+},
+"https://fujairahfreetradezone.com/appdir/company-listing.php": {
+"class": "dns",
+"code": null
+},
+"https://fundacions.xunta.gal/consulta-fundacions/": {
+"class": "wall",
+"code": 200
+},
+"https://gateway.hamburg.de/hamburggateway/fvp/fv/Justiz/Stiftungsdatenbank/?sid=55": {
+"class": "dns",
+"code": null
+},
+"https://govapps.economy.gov.il/cooperativesocieties/": {
+"class": "open",
+"code": 200
+},
+"https://groupements-associatifs.gouv.mc/assomc/assocmc.nsf": {
+"class": "open",
+"code": 200
+},
+"https://gufe-rca.org/": {
+"class": "open",
+"code": 200
+},
+"https://guyanasecuritiescouncil.com/": {
+"class": "open",
+"code": 200
+},
+"https://hanfa.hr/investicijski-fondovi/registri/": {
+"class": "http",
+"code": 404
+},
+"https://hbe.ehawaii.gov/documents/search.html": {
+"class": "open",
+"code": 200
+},
+"https://hebammen.at/gremium/hebammenregister/": {
+"class": "open",
+"code": 200
+},
+"https://icmsweb.justice.gov.za/mastersinformation": {
+"class": "wall",
+"code": 200
+},
+"https://icrs.informe.org/nei-sos-icrs/ICRS?MainPage": {
+"class": "ssl",
+"lax": "http",
+"code": 404
+},
+"https://info.bml.gv.at/themen/wasser/wisa/datenverbund/wis-bl.html": {
+"class": "ssl",
+"lax": "open",
+"code": 200
+},
+"https://innovationcity.com/": {
+"class": "open",
+"code": 200
+},
+"https://is-register.companiesoffice.govt.nz/": {
+"class": "open",
+"code": 200
+},
+"https://isesf.justice.cz/": {
+"class": "open",
+"code": 200
+},
+"https://ives.minv.sk/rez/registre/pages/start.aspx?type=oz": {
+"class": "http",
+"code": 503
+},
+"https://jsc.gov.jo/": {
+"class": "http",
+"code": 302
+},
+"https://jucetins.to.gov.br/": {
+"class": "timeout",
+"code": null
+},
+"https://kgd.gov.kz/en": {
+"class": "timeout",
+"code": null
+},
+"https://klinischepsychologie.ehealth.gv.at/": {
+"class": "open",
+"code": 200
+},
+"https://landing.dmcc.ae/public-search": {
+"class": "open",
+"code": 200
+},
+"https://lcma.gov.ly/en/": {
+"class": "open",
+"code": 200
+},
+"https://ltg.gov.vi/departments/banking-insurance-and-financial-regulation/": {
+"class": "open",
+"code": 200
+},
+"https://magyarugyvedikamara.hu/html/nyilvanos-kereso/": {
+"class": "open",
+"code": 200
+},
+"https://maper.mjusticia.gob.es/Maper/buscarRER.action": {
+"class": "open",
+"code": 200
+},
+"https://mapping.ncua.gov/ResearchCreditUnion.aspx": {
+"class": "timeout",
+"code": null
+},
+"https://masdarcityfreezone.com/home": {
+"class": "http",
+"code": 500
+},
+"https://mbr.mt/": {
+"class": "open",
+"code": 200
+},
+"https://mbsecurities.ca/": {
+"class": "open",
+"code": 200
+},
+"https://mci.gov.sa/en/eservices/Pages/default.aspx": {
+"class": "dns",
+"code": null
+},
+"https://mersis.gtb.gov.tr/Portal/KullaniciIslemleri/GirisIslemleri": {
+"class": "open",
+"code": 200
+},
+"https://mik.brandenburg.de/sixcms/detail.php/bb1.c.243051.de": {
+"class": "open",
+"code": 200
+},
+"https://mobile.digital.gov.fj/EServices/Index": {
+"class": "open",
+"code": 200
+},
+"https://mutuals.fca.org.uk/": {
+"class": "open",
+"code": 200
+},
+"https://myportal.dfs.ny.gov/web/guest-applications/ins.-company-search": {
+"class": "open",
+"code": 200
+},
+"https://mysociety.my/societies": {
+"class": "timeout",
+"code": null
+},
+"https://nationalbank.kz/en": {
+"class": "open",
+"code": 200
+},
+"https://naurufinance.info/": {
+"class": "open",
+"code": 200
+},
+"https://nav.gov.hu/adatbazisok/adatbleker/egyebszerv/egyeb_szervezetek_egyszeru": {
+"class": "open",
+"code": 200
+},
+"https://nbe.gov.et/": {
+"class": "open",
+"code": 200
+},
+"https://nbg.gov.ge/en": {
+"class": "open",
+"code": 200
+},
+"https://nbr.gov.bd/": {
+"class": "open",
+"code": 200
+},
+"https://ngo.mjs.bg/bg": {
+"class": "dns",
+"code": null
+},
+"https://ngodarpan.gov.in/index.php/search/": {
+"class": "open",
+"code": 200
+},
+"https://nia.gov.kn/ministries/legal/#company-registry": {
+"class": "open",
+"code": 200
+},
+"https://nis.jamii.go.tz/login": {
+"class": "open",
+"code": 200
+},
+"https://nssc.novascotia.ca/": {
+"class": "open",
+"code": 200
+},
+"https://occ.gov/institution-search/active": {
+"class": "open",
+"code": 200
+},
+"https://ocif.pr.gov": {
+"class": "open",
+"code": 200
+},
+"https://oknyir.kh.gov.hu/Kereses/TarsashazKezelo": {
+"class": "open",
+"code": 200
+},
+"https://online.trakhees.ae/oaservices/login/form.htm": {
+"class": "open",
+"code": 200
+},
+"https://onlineservices.tin.egov-nsdl.com/etaxnew/tdsnontds.jsp#": {
+"class": "dns",
+"code": null
+},
+"https://ope.ed.gov/dapip/#/home": {
+"class": "open",
+"code": 200
+},
+"https://opi.dfo.kz/p/en/dfo-search/opi-search": {
+"class": "http",
+"code": 404
+},
+"https://or.justice.cz/ias/ui/rejstrik": {
+"class": "open",
+"code": 200
+},
+"https://oss.go.id/": {
+"class": "open",
+"code": 200
+},
+"https://portal.dgr.gub.uy/": {
+"class": "open",
+"code": 200
+},
+"https://portal.sat.gob.gt/portal/consulta-registro-tributario-unificado/": {
+"class": "wall",
+"code": 403
+},
+"https://portalsat.plataforma.sat.gob.mx/RecuperacionDeCertificados/": {
+"class": "ssl",
+"lax": "ssl",
+"code": null
+},
+"https://prcorpfiling.f1hst.com/CorporationSearch.aspx": {
+"class": "open",
+"code": 200
+},
+"https://prod.ceidg.gov.pl/CEIDG/CEIDG.Public.UI/Search.aspx": {
+"class": "wall",
+"code": 403
+},
+"https://public.cbl.org.lr/": {
+"class": "open",
+"code": 200
+},
+"https://publicmanager-guenet.cloud-stp.net/publicmanager-guenet/pages/index.php5": {
+"class": "dns",
+"code": null
+},
+"https://quickstart.sos.nh.gov/online/Account/LandingPage": {
+"class": "http",
+"code": 403
+},
+"https://rakez.com/": {
+"class": "open",
+"code": 200
+},
+"https://rakports.ae/ports/saqr-port-and-free-zone/": {
+"class": "open",
+"code": 200
+},
+"https://raktda.com/": {
+"class": "open",
+"code": 200
+},
+"https://register.fca.org.uk": {
+"class": "open",
+"code": 200
+},
+"https://registration.telangana.gov.in/index.htm": {
+"class": "timeout",
+"code": null
+},
+"https://registri-npo-mpu.gov.hr/#!udruge": {
+"class": "open",
+"code": 200
+},
+"https://registri.uprava.hr/#!pravneOsobeKC": {
+"class": "timeout",
+"code": null
+},
+"https://registroimprese.cc.sm/": {
+"class": "ssl",
+"lax": "open",
+"code": 200
+},
+"https://registry.justice.gov.ck/corp/search.aspx": {
+"class": "wall",
+"code": 200
+},
+"https://rfs.mponline.gov.in/Portal/Services/FirmsAndSociety/Homenew.aspx": {
+"class": "timeout",
+"code": null
+},
+"https://rgd.legalaffairs.gov.tt/": {
+"class": "http",
+"code": 503
+},
+"https://rmi-mof.com/": {
+"class": "open",
+"code": 200
+},
+"https://rpc.economia.gob.mx": {
+"class": "open",
+"code": 200
+},
+"https://sb.gob.do/": {
+"class": "http",
+"code": 307
+},
+"https://sbs.naic.org/solar-external-lookup/": {
+"class": "http",
+"code": 403
+},
+"https://sccefile.scc.virginia.gov/Find/Business": {
+"class": "timeout",
+"code": null
+},
+"https://sec.gov.gh/": {
+"class": "open",
+"code": 200
+},
+"https://sec.gov.mk/": {
+"class": "open",
+"code": 200
+},
+"https://sec.gov.ng/cmos/#": {
+"class": "open",
+"code": 200
+},
+"https://secm.gov.mm/en/home/": {
+"class": "open",
+"code": 200
+},
+"https://secure.dlca.vi.gov/license/Asps/Search/License_search.aspx": {
+"class": "open",
+"code": 200
+},
+"https://secure.dor.wa.gov/gteunauth/_/": {
+"class": "open",
+"code": 200
+},
+"https://secure.utah.gov/bes/": {
+"class": "wall",
+"code": 403
+},
+"https://seczim.co.zw/": {
+"class": "open",
+"code": 200
+},
+"https://sede.gobiernodecanarias.org/sede/verifica_doc": {
+"class": "wall",
+"code": 200
+},
+"https://sede.mir.gob.es/nfrontal/webasocia.html": {
+"class": "open",
+"code": 200
+},
+"https://sede.xunta.gal/cve": {
+"class": "open",
+"code": 200
+},
+"https://service.hessen.de/html/Einsicht-in-das-Stiftungsverzeichnis-9109.htm": {
+"class": "open",
+"code": 200
+},
+"https://servicesenligne.justice.gov.ma/": {
+"class": "open",
+"code": 200
+},
+"https://servicios.camarasantodomingo.do/consultaRm.aspx": {
+"class": "dns",
+"code": null
+},
+"https://servicios.dgi.gub.uy/ServiciosEnLinea/dgi--servicios-en-linea--impresion-de-boletos-de-pago?es": {
+"class": "http",
+"code": 404
+},
+"https://servicios.jcyl.es/waso": {
+"class": "open",
+"code": 200
+},
+"https://servicios.seps.gob.ec/gosf-internet/paginas/consultarOrganizaciones.jsf": {
+"class": "open",
+"code": 200
+},
+"https://servicios.set.gov.py/eset-publico/perfilPublicoContribIService.do": {
+"class": "wall",
+"code": 200
+},
+"https://servizi.lavoro.gov.it/runts/it-it/Ricerca-enti": {
+"class": "open",
+"code": 200
+},
+"https://shcc.shj.ae/": {
+"class": "open",
+"code": 200
+},
+"https://sidjilcom.cnrc.dz/web/cnrc/accueil": {
+"class": "open",
+"code": 200
+},
+"https://simv.gob.do/": {
+"class": "wall",
+"code": 403
+},
+"https://slovak.statistics.sk/wps/portal/ext/Databases/register_organizacii/": {
+"class": "wall",
+"code": 403
+},
+"https://smips.moe.gov.my/utama.cfm?cari": {
+"class": "timeout",
+"code": null
+},
+"https://sogn.dk/": {
+"class": "open",
+"code": 200
+},
+"https://sos.ks.gov/businesses/businesses.html": {
+"class": "open",
+"code": 200
+},
+"https://sosenterprise.sd.gov/BusinessServices/Business/FilingSearch.aspx": {
+"class": "wall",
+"code": 200
+},
+"https://srtip.ae/": {
+"class": "open",
+"code": 200
+},
+"https://ssf.gob.sv/": {
+"class": "open",
+"code": 200
+},
+"https://stat.gov.kz/en/": {
+"class": "open",
+"code": 200
+},
+"https://stiftelser.lansstyrelsen.se/StiftWeb/SSearch.aspx": {
+"class": "open",
+"code": 200
+},
+"https://stiftungen.sachsen-anhalt.de/": {
+"class": "open",
+"code": 200
+},
+"https://sudreg.pravosudje.hr/registar/f?p=150:1": {
+"class": "open",
+"code": 200
+},
+"https://superfundlookup.gov.au/": {
+"class": "wall",
+"code": 200
+},
+"https://supervalores.gob.pa/": {
+"class": "open",
+"code": 200
+},
+"https://svgfsa.com/": {
+"class": "open",
+"code": 200
+},
+"https://tax.gov.ae/en/": {
+"class": "open",
+"code": 200
+},
+"https://telematici.agenziaentrate.gov.it/VerificaCF/VerificaCfPnf.do": {
+"class": "wall",
+"code": 200
+},
+"https://texmas.com/dubai-textile-city": {
+"class": "wall",
+"code": 429
+},
+"https://tnbear.tn.gov/ECommerce/FilingSearch.aspx": {
+"class": "timeout",
+"code": null
+},
+"https://tracuunnt.gdt.gov.vn/": {
+"class": "timeout",
+"code": null
+},
+"https://tradelicence.scc.gov.bd/licence-check": {
+"class": "wall",
+"code": 403
+},
+"https://treaties.un.org/Pages/AdvanceSearch.aspx?tab=UNTS&clang=_en": {
+"class": "open",
+"code": 200
+},
+"https://uaqftz.com/licensing-services": {
+"class": "open",
+"code": 200
+},
+"https://udyamregistration.gov.in/Udyam_Verify.aspx": {
+"class": "open",
+"code": 200
+},
+"https://virksomhedsregister.finanstilsynet.dk/virksomhedsomraader-en.html": {
+"class": "open",
+"code": 200
+},
+"https://www-cns.mkcr.cz/cns_internet/": {
+"class": "open",
+"code": 200
+},
+"https://www.a-tvp.si/eng/lists-of-issued-licences-/list-of-issued-licences": {
+"class": "wall",
+"code": 403
+},
+"https://www.aade.gr/en": {
+"class": "wall",
+"code": 403
+},
+"https://www.achurchnearyou.com/": {
+"class": "open",
+"code": 200
+},
+"https://www.acnc.gov.au/charity/charities": {
+"class": "timeout",
+"code": null
+},
+"https://www.adafz.ae/en/": {
+"class": "open",
+"code": 200
+},
+"https://www.aerztekammer.at/arztsuche#%C3%84rzteliste": {
+"class": "open",
+"code": 200
+},
+"https://www.afm.nl/en/professionals/registers": {
+"class": "open",
+"code": 200
+},
+"https://www.aif.va/ENG/Home.aspx": {
+"class": "dns",
+"code": null
+},
+"https://www.ajmanchamber.ae/abm/Default.aspx?lang=en": {
+"class": "http",
+"code": 404
+},
+"https://www.amcm.gov.mo/en": {
+"class": "open",
+"code": 200
+},
+"https://www.ammc.ma/en": {
+"class": "open",
+"code": 200
+},
+"https://www.apif.net/index.php/en/": {
+"class": "ssl",
+"lax": "ssl",
+"code": null
+},
+"https://www.appmybizaccount.gov.on.ca/sodp/portal/osb/!ut/p/b0/04_Sj9CPykssy0xPLMnMz0vMAfIjCxLTU3My87Kt8ouT9Aryi0oSc_QKSpNyMpP1MvJzU_ULsh0VAfzzwt0!/": {
+"class": "http",
+"code": 404
+},
+"https://www.apra.gov.au/register-superannuation": {
+"class": "open",
+"code": 200
+},
+"https://www.argentina.gob.ar/cnv": {
+"class": "open",
+"code": 200
+},
+"https://www.argentina.gob.ar/justicia/registro-nacional-sociedades": {
+"class": "open",
+"code": 200
+},
+"https://www.arl-bs.niedersachsen.de/startseite/grundbesitz_stiftungen/stiftungen/stiftungen-125836.html": {
+"class": "open",
+"code": 200
+},
+"https://www.arl-lg.niedersachsen.de/startseite/unsere_themen_neu/beratung_und_genehmigung_von_stiftungen/im-dialog-mit-den-stiftungen-125375.html": {
+"class": "open",
+"code": 200
+},
+"https://www.arl-lw.niedersachsen.de/stiftungen": {
+"class": "open",
+"code": 200
+},
+"https://www.arl-we.niedersachsen.de/startseite/grundbesitz_und_stiftungen/stiftungen/": {
+"class": "open",
+"code": 200
+},
+"https://www.artf.cg/": {
+"class": "open",
+"code": 200
+},
+"https://www.asfi.gob.bo/": {
+"class": "open",
+"code": 200
+},
+"https://www.bafin.de/EN/Aufsicht/unternehmen_node_en.html": {
+"class": "open",
+"code": 200
+},
+"https://www.bancentral.gov.do/": {
+"class": "open",
+"code": 200
+},
+"https://www.bancocentral.tl/en": {
+"class": "open",
+"code": 200
+},
+"https://www.bancomoc.mz/": {
+"class": "open",
+"code": 200
+},
+"https://www.bank-of-algeria.dz/": {
+"class": "open",
+"code": 200
+},
+"https://www.bankofbotswana.bw/": {
+"class": "open",
+"code": 200
+},
+"https://www.bankpng.gov.pg/": {
+"class": "wall",
+"code": 403
+},
+"https://www.banky-foibe.mg/": {
+"class": "open",
+"code": 200
+},
+"https://www.barreau.lu/annuaire/": {
+"class": "open",
+"code": 200
+},
+"https://www.bc.gob.cu/": {
+"class": "open",
+"code": 200
+},
+"https://www.bcb.gov.br/": {
+"class": "open",
+"code": 200
+},
+"https://www.bcc.cd/": {
+"class": "open",
+"code": 200
+},
+"https://www.bce.fin.ec/en/": {
+"class": "open",
+"code": 200
+},
+"https://www.bceao.int/index.php/en": {
+"class": "open",
+"code": 200
+},
+"https://www.bch.hn/": {
+"class": "open",
+"code": 200
+},
+"https://www.bcm.mr/": {
+"class": "open",
+"code": 200
+},
+"https://www.bcrg-guinee.org/": {
+"class": "open",
+"code": 200
+},
+"https://www.bcsc.bc.ca/": {
+"class": "open",
+"code": 200
+},
+"https://www.bcsm.sm/site/en/home.html": {
+"class": "http",
+"code": 404
+},
+"https://www.bct.gov.tn/bct/siteprod/index.jsp?la=AN": {
+"class": "open",
+"code": 200
+},
+"https://www.bcu.gub.uy/Servicios-Financieros-SSF/Paginas/Default.aspx": {
+"class": "ssl",
+"lax": "http",
+"code": 404
+},
+"https://www.bdcb.gov.bn/home.aspx": {
+"class": "http",
+"code": 404
+},
+"https://www.bea-brak.de/bravsearch/search.brak": {
+"class": "open",
+"code": 200
+},
+"https://www.beac.int/": {
+"class": "open",
+"code": 200
+},
+"https://www.belizefsc.org.bz/bicar/": {
+"class": "http",
+"code": 404
+},
+"https://www.belizefsc.org.bz/home/": {
+"class": "http",
+"code": 404
+},
+"https://www.berlin.de/sen/justiz/service/stiftungsaufsicht/artikel.275316.php": {
+"class": "open",
+"code": 200
+},
+"https://www.bmdw.gv.at/DigitalisierungundEGovernment/Stammzahlenregisterbehoerde/Ergaenzungsregister/Seiten/Ergaenzungsregister-fuer-sonstige-Betroffene-.aspx": {
+"class": "dns",
+"code": null
+},
+"https://www.bmi.gv.at/409/start.aspx": {
+"class": "open",
+"code": 200
+},
+"https://www.bna.ao/#/": {
+"class": "open",
+"code": 200
+},
+"https://www.bnm.md/en": {
+"class": "open",
+"code": 200
+},
+"https://www.bnr.ro/Registre-si-Liste-717.aspx": {
+"class": "open",
+"code": 200
+},
+"https://www.bnr.rw/home/": {
+"class": "open",
+"code": 200
+},
+"https://www.bol.gov.la/en/index": {
+"class": "ssl",
+"lax": "open",
+"code": 200
+},
+"https://www.bon.com.na/": {
+"class": "timeout",
+"code": null
+},
+"https://www.boss.gov.ss/": {
+"class": "open",
+"code": 200
+},
+"https://www.bot.go.tz/": {
+"class": "open",
+"code": 200
+},
+"https://www.bou.or.ug/bou/supervision/financial_institutions.html": {
+"class": "open",
+"code": 200
+},
+"https://www.boz.zm/": {
+"class": "open",
+"code": 200
+},
+"https://www.bportugal.pt/en/page/list-institutions-statistical-purposes": {
+"class": "http",
+"code": 403
+},
+"https://www.brb.bi/": {
+"class": "open",
+"code": 200
+},
+"https://www.brh.ht/": {
+"class": "open",
+"code": 200
+},
+"https://www.brreg.no/": {
+"class": "open",
+"code": 200
+},
+"https://www.bstbk.de/de/": {
+"class": "open",
+"code": 200
+},
+"https://www.bundeswahlleiterin.de/parteien.html": {
+"class": "open",
+"code": 200
+},
+"https://www.business.gov.bh/": {
+"class": "timeout",
+"code": null
+},
+"https://www.business.gov.om/wps/portal/ecr/home": {
+"class": "open",
+"code": 200
+},
+"https://www.businessregistries.gov.ws/": {
+"class": "open",
+"code": 200
+},
+"https://www.businessregistry.gr": {
+"class": "open",
+"code": 200
+},
+"https://www.bvifsc.vg/registry-corporate-affairs": {
+"class": "wall",
+"code": 403
+},
+"https://www.caib.es/sites/entitatsesportives/es/clubs_inscrits/": {
+"class": "open",
+"code": 200
+},
+"https://www.caib.es/sites/fundacions/es/mapa/": {
+"class": "open",
+"code": 200
+},
+"https://www.camaracomerciochinchina.org/": {
+"class": "ssl",
+"lax": "open",
+"code": 200
+},
+"https://www.cba.am": {
+"class": "open",
+"code": 200
+},
+"https://www.cbar.az/home?language=en": {
+"class": "timeout",
+"code": null
+},
+"https://www.cbaruba.org/": {
+"class": "open",
+"code": 200
+},
+"https://www.cbb.gov.bh/collective-investment-undertakings/": {
+"class": "open",
+"code": 200
+},
+"https://www.cbcg.me/en": {
+"class": "open",
+"code": 200
+},
+"https://www.cbe.org.eg/en/Pages/default.aspx": {
+"class": "open",
+"code": 200
+},
+"https://www.cbg.gm/": {
+"class": "open",
+"code": 200
+},
+"https://www.cbi.ir/simplelist/1462.aspx": {
+"class": "timeout",
+"code": null
+},
+"https://www.cbiraq.org/": {
+"class": "timeout",
+"code": null
+},
+"https://www.cbk.gov.kw/en": {
+"class": "open",
+"code": 200
+},
+"https://www.cbm.gov.mm/my": {
+"class": "open",
+"code": 200
+},
+"https://www.cbn.gov.ng/": {
+"class": "open",
+"code": 200
+},
+"https://www.cbr.ru/eng/": {
+"class": "open",
+"code": 200
+},
+"https://www.cbsi.com.sb/": {
+"class": "open",
+"code": 200
+},
+"https://www.cbsl.gov.lk/": {
+"class": "open",
+"code": 200
+},
+"https://www.cbt.tm/en/": {
+"class": "open",
+"code": 200
+},
+"https://www.cbvs.sr/en/": {
+"class": "open",
+"code": 200
+},
+"https://www.ccit.hn/registromercantil": {
+"class": "open",
+"code": 200
+},
+"https://www.cdslindia.com/investors/searchDNR.aspx": {
+"class": "open",
+"code": 200
+},
+"https://www.central-bank.org.tt/": {
+"class": "open",
+"code": 200
+},
+"https://www.centralbank.cw/functions/supervision/supervised-institutions": {
+"class": "wall",
+"code": 403
+},
+"https://www.centralbank.go.ke/": {
+"class": "http",
+"code": 307
+},
+"https://www.centralbank.org.ls/": {
+"class": "ssl",
+"lax": "open",
+"code": 200
+},
+"https://www.centralbank.org.sz/": {
+"class": "open",
+"code": 200
+},
+"https://www.centralbankbahamas.com/": {
+"class": "open",
+"code": 200
+},
+"https://www.cfetogo.tg/": {
+"class": "open",
+"code": 200
+},
+"https://www.charities.gov.sg": {
+"class": "open",
+"code": 200
+},
+"https://www.charitiesnys.com/RegistrySearch/search_charities.jsp": {
+"class": "open",
+"code": 200
+},
+"https://www.charitiesregulator.ie/": {
+"class": "wall",
+"code": 403
+},
+"https://www.charitycommissionni.org.uk/": {
+"class": "open",
+"code": 200
+},
+"https://www.cima.ky/": {
+"class": "open",
+"code": 200
+},
+"https://www.cipa.co.bw/": {
+"class": "open",
+"code": 200
+},
+"https://www.ciregistry.ky/": {
+"class": "open",
+"code": 200
+},
+"https://www.cma.gov.ae/": {
+"class": "open",
+"code": 200
+},
+"https://www.cma.gov.kw/en/web/cma/home": {
+"class": "open",
+"code": 200
+},
+"https://www.cma.gov.lb/": {
+"class": "open",
+"code": 200
+},
+"https://www.cma.or.ke/": {
+"class": "open",
+"code": 200
+},
+"https://www.cma.org.sa": {
+"class": "open",
+"code": 200
+},
+"https://www.cmb.gov.tr/": {
+"class": "open",
+"code": 200
+},
+"https://www.cmc.gv.ao/sites/main/pt/Paginas/Home.aspx": {
+"class": "dns",
+"code": null
+},
+"https://www.cmda.gov.mv/": {
+"class": "open",
+"code": 200
+},
+"https://www.cmf.tn/": {
+"class": "open",
+"code": 200
+},
+"https://www.cmfchile.cl/portal/principal/613/w3-channel.html": {
+"class": "open",
+"code": 200
+},
+"https://www.cmsa.go.tz/": {
+"class": "open",
+"code": 200
+},
+"https://www.cnbs.gob.hn/": {
+"class": "open",
+"code": 200
+},
+"https://www.cnv.gov.py": {
+"class": "dns",
+"code": null
+},
+"https://www.commerce.alaska.gov/cbp/main/Search/Entities": {
+"class": "wall",
+"code": 403
+},
+"https://www.commerce.gov.mp/registrar": {
+"class": "http",
+"code": 403
+},
+"https://www.comunidad.madrid/servicios/asociaciones-fundaciones-colegios-profesionales/registro-fundaciones-comunidad-madrid": {
+"class": "http",
+"code": 404
+},
+"https://www.conservador.cl/portal/": {
+"class": "wall",
+"code": 200
+},
+"https://www.corporationsandtrademarks.vi.gov/usvi-master": {
+"class": "open",
+"code": 200
+},
+"https://www.cosob.org/": {
+"class": "open",
+"code": 200
+},
+"https://www.cra.gov.bt/": {
+"class": "open",
+"code": 200
+},
+"https://www.creationdentreprise.sn/rechercher-une-societe": {
+"class": "dns",
+"code": null
+},
+"https://www.cssda.gov.cy/": {
+"class": "http",
+"code": 403
+},
+"https://www.dfsa.ae/public-register/firms": {
+"class": "open",
+"code": 200
+},
+"https://www.dgii.gov.do/app/WebApps/ConsultasWeb/consultas/rnc.aspx": {
+"class": "open",
+"code": 200
+},
+"https://www.dhcc.ae/": {
+"class": "open",
+"code": 200
+},
+"https://www.dicgc.org.in/": {
+"class": "timeout",
+"code": null
+},
+"https://www.dnb.nl/en/public-register": {
+"class": "open",
+"code": 200
+},
+"https://www.dob.texas.gov/entity-search": {
+"class": "open",
+"code": 200
+},
+"https://www.dortmunder-stiftungsportal.de/stiftungen/register": {
+"class": "open",
+"code": 200
+},
+"https://www.dsaj.gov.mo/index_tc.aspx": {
+"class": "open",
+"code": 200
+},
+"https://www.dsoa.ae/": {
+"class": "open",
+"code": 200
+},
+"https://www.dubaicommercity.ae/": {
+"class": "open",
+"code": 200
+},
+"https://www.dubaisouth.ae/en/company-directory": {
+"class": "open",
+"code": 200
+},
+"https://www.dwtc.com/en/": {
+"class": "open",
+"code": 200
+},
+"https://www.e-register.am/": {
+"class": "open",
+"code": 200
+},
+"https://www.educacion.gob.es/ruct/home": {
+"class": "open",
+"code": 200
+},
+"https://www.et.gr/SearchFekLektiko": {
+"class": "http",
+"code": 404
+},
+"https://www.euskadi.eus/buscador-de-cooperativas/web01-a2gizeko/es/": {
+"class": "open",
+"code": 200
+},
+"https://www.euskadi.eus/gobierno-vasco/registros-administrativos/-/registro-fundaciones-buscador/": {
+"class": "open",
+"code": 200
+},
+"https://www.euskadi.eus/registro-asociaciones-buscador/web01-a2aderre/es/": {
+"class": "open",
+"code": 200
+},
+"https://www.expocitydubai.com/en/business-at-expo-city-dubai/business-directory/": {
+"class": "open",
+"code": 200
+},
+"https://www.falklands.gov.fk/finance/": {
+"class": "open",
+"code": 200
+},
+"https://www.falklands.gov.fk/registry/": {
+"class": "open",
+"code": 200
+},
+"https://www.fcaa.gov.sk.ca/": {
+"class": "open",
+"code": 200
+},
+"https://www.fcnb.ca/en": {
+"class": "open",
+"code": 200
+},
+"https://www.ffiec.gov/NPW": {
+"class": "wall",
+"code": 403
+},
+"https://www.finance.gov.mp/": {
+"class": "open",
+"code": 200
+},
+"https://www.finanssivalvonta.fi/en": {
+"class": "open",
+"code": 200
+},
+"https://www.finanstilsynet.no/": {
+"class": "open",
+"code": 200
+},
+"https://www.finma.ch/de/finma-public/bewilligte-institute-personen-und-produkte/": {
+"class": "open",
+"code": 200
+},
+"https://www.finra.org": {
+"class": "open",
+"code": 200
+},
+"https://www.fktk.lv/en/market/": {
+"class": "open",
+"code": 200
+},
+"https://www.fma-li.li/en/": {
+"class": "open",
+"code": 200
+},
+"https://www.fma.govt.nz/": {
+"class": "wall",
+"code": 403
+},
+"https://www.fma.gv.at/en/": {
+"class": "open",
+"code": 200
+},
+"https://www.fsa.go.jp/en/regulated/licensed/index.html": {
+"class": "open",
+"code": 200
+},
+"https://www.fsc.gi/": {
+"class": "wall",
+"code": 403
+},
+"https://www.fsc.go.kr/eng/index": {
+"class": "open",
+"code": 200
+},
+"https://www.fsc.gov.tw/en/index.jsp": {
+"class": "open",
+"code": 200
+},
+"https://www.fsca.co.za": {
+"class": "open",
+"code": 200
+},
+"https://www.fscmauritius.org/en/supervision/register-of-licensees": {
+"class": "wall",
+"code": 200
+},
+"https://www.fsma.be/en/data-portal": {
+"class": "open",
+"code": 200
+},
+"https://www.fsra-sthelena.com/": {
+"class": "dns",
+"code": null
+},
+"https://www.fsra.co.sz/": {
+"class": "open",
+"code": 200
+},
+"https://www.fsrc.kn/": {
+"class": "http",
+"code": 404
+},
+"https://www.fujmun.gov.ae/LicenseInquiry.aspx": {
+"class": "open",
+"code": 200
+},
+"https://www.fundsquare.net/search": {
+"class": "open",
+"code": 200
+},
+"https://www.garfin.gd/": {
+"class": "open",
+"code": 200
+},
+"https://www.gesundheit.gv.at/gesundheitsleistungen/gesundheitsberuferegister/oeffentliches-register.html": {
+"class": "open",
+"code": 200
+},
+"https://www.gfsc.gg/": {
+"class": "open",
+"code": 200
+},
+"https://www.gibraltar.gov.gi/list-of-gibraltar-charities": {
+"class": "open",
+"code": 200
+},
+"https://www.gob.mx/cnbv": {
+"class": "open",
+"code": 200
+},
+"https://www.gob.mx/shcp/documentos/catalogo-del-sistema-financiero-mexicano": {
+"class": "open",
+"code": 200
+},
+"https://www.goldanddiamondpark.com/": {
+"class": "timeout",
+"code": null
+},
+"https://www.gov.br/cvm/pt-br": {
+"class": "open",
+"code": 200
+},
+"https://www.gov.gr/en/upourgeia/upourgeio-nautilias-kai-nesiotikes-politikes/nautilias-kai-nesiotikes-politikes/metroo-nautiliakon-etaireion-ploion-anapsukhes-nepa": {
+"class": "wall",
+"code": 403
+},
+"https://www.gov.im/search?q=index-of-charities-registered-in-the-isle-of-man": {
+"class": "open",
+"code": 200
+},
+"https://www.gov.kz/memleket/entities/ardfm?lang=en": {
+"class": "open",
+"code": 200
+},
+"https://www.gov.nl.ca/dgsnl/department/branches/divisions/fsr/": {
+"class": "http",
+"code": 404
+},
+"https://www.gov.uk/government/organisations/charity-commission": {
+"class": "open",
+"code": 200
+},
+"https://www.gov.uk/government/publications/public-list-of-active-trade-unions-official-list-and-schedule": {
+"class": "open",
+"code": 200
+},
+"https://www.gst.gov.in/": {
+"class": "timeout",
+"code": null
+},
+"https://www.guamtax.com/": {
+"class": "timeout",
+"code": null
+},
+"https://www.guernseyregistry.com/CharityNPOregister": {
+"class": "open",
+"code": 200
+},
+"https://www.houjin-bangou.nta.go.jp/": {
+"class": "open",
+"code": 200
+},
+"https://www.icegate.gov.in/EnqMod/": {
+"class": "ssl",
+"lax": "ssl",
+"code": null
+},
+"https://www.igae.pap.hacienda.gob.es/sitios/igae/es-ES/basesdatos/invente/paginas/inicio.aspx": {
+"class": "open",
+"code": 200
+},
+"https://www.im.nrw/stiftungsverzeichnis/stiftungen-suchen": {
+"class": "open",
+"code": 200
+},
+"https://www.incometax.gov.in/iec/foportal/": {
+"class": "open",
+"code": 200
+},
+"https://www.inneres.bremen.de/inneres/buerger_und_staat/stiftungen-2121": {
+"class": "open",
+"code": 200
+},
+"https://www.insurancecommission.gov.lb/companies?tab=INSURANCE_COMPANIES&lang=en&page=1&take=10": {
+"class": "open",
+"code": 200
+},
+"https://www.iomfsa.im/": {
+"class": "open",
+"code": 200
+},
+"https://www.ird.gov.hk/eng/tax/ach_search.htm": {
+"class": "open",
+"code": 200
+},
+"https://www.isa.gov.il/sites/isaeng/Pages/default.aspx": {
+"class": "open",
+"code": 200
+},
+"https://www.isc.ca/corporateregistry/Pages/default.aspx": {
+"class": "http",
+"code": 404
+},
+"https://www.isc.gov.iq/index.php?lang=en": {
+"class": "http",
+"code": 404
+},
+"https://www.isee.nc/ridet#liste-d-entreprises": {
+"class": "open",
+"code": 200
+},
+"https://www.jafza.ae/": {
+"class": "open",
+"code": 200
+},
+"https://www.jerseyfsc.org/industry/sectors/funds/": {
+"class": "wall",
+"code": 403
+},
+"https://www.jucees.es.gov.br/consulta_empresas/": {
+"class": "http",
+"code": 404
+},
+"https://www.jucese.se.gov.br/": {
+"class": "timeout",
+"code": null
+},
+"https://www.justice.cz/": {
+"class": "open",
+"code": 200
+},
+"https://www.justice.gov.nt.ca/en/divisions/legal-registries-division/corporate-registries/": {
+"class": "open",
+"code": 200
+},
+"https://www.justice.gov.nt.ca/en/divisions/legal-registries-division/securities-office/": {
+"class": "open",
+"code": 200
+},
+"https://www.justiz.gv.at/web2013/html/default/2c9484852308c2a601240b693e1c0860.de.html": {
+"class": "ssl",
+"lax": "http",
+"code": 404
+},
+"https://www.kap.org.tr/en/": {
+"class": "open",
+"code": 200
+},
+"https://www.kemendag.go.id/en": {
+"class": "http",
+"code": 404
+},
+"https://www.kezadgroup.com/en": {
+"class": "open",
+"code": 200
+},
+"https://www.knf.gov.pl/podmioty": {
+"class": "open",
+"code": 200
+},
+"https://www.lawsoc-ni.org/solicitors": {
+"class": "open",
+"code": 200
+},
+"https://www.lds.sachsen.de/kommunal21/?ID=104&art_param=12": {
+"class": "open",
+"code": 200
+},
+"https://www.lfsacoral.gov.my/": {
+"class": "ssl",
+"lax": "http",
+"code": 403
+},
+"https://www.lsc.gov.la/EN/": {
+"class": "open",
+"code": 200
+},
+"https://www.lursoft.lv/?l=en": {
+"class": "open",
+"code": 200
+},
+"https://www.meydanfz.ae/": {
+"class": "open",
+"code": 200
+},
+"https://www.mfed.gov.ki/": {
+"class": "open",
+"code": 200
+},
+"https://www.mfsa.mt/financial-services-register/": {
+"class": "wall",
+"code": 403
+},
+"https://www.minagric.gr/for-farmer-2/sillogikes-agrotikes-organoseis": {
+"class": "wall",
+"code": 403
+},
+"https://www.minepatgov.org/": {
+"class": "dns",
+"code": null
+},
+"https://www.minjus.gob.cu/es/servicios/registro-mercantil": {
+"class": "open",
+"code": 200
+},
+"https://www.mjusticia.gob.es/es/ciudadania/registros/fundaciones-competencia/buscador-fundaciones": {
+"class": "open",
+"code": 200
+},
+"https://www.mlsi.gov.cy/mlsi/sid/sidv2.nsf/All/184DE19994527BCDC2258AAF0028BCC7?OpenDocument": {
+"class": "open",
+"code": 200
+},
+"https://www.mma.gov.mv/#/": {
+"class": "open",
+"code": 200
+},
+"https://www.mnb.hu/en/supervision/licensing-and-institution-oversight/market-participants/search-of-market-participants": {
+"class": "open",
+"code": 200
+},
+"https://www.moci.gov.qa": {
+"class": "open",
+"code": 200
+},
+"https://www.motie.go.kr/kor/contents/105": {
+"class": "open",
+"code": 200
+},
+"https://www.mpfa.org.hk/en": {
+"class": "open",
+"code": 200
+},
+"https://www.mscbs.gob.es/profesionales/socCientificas/colegios.htm": {
+"class": "http",
+"code": 404
+},
+"https://www.nalog.ru/eng/": {
+"class": "open",
+"code": 200
+},
+"https://www.namfisa.com.na/": {
+"class": "open",
+"code": 200
+},
+"https://www.navarra.es/es/registro-de-asociaciones-fundaciones-y-colegios-profesionales": {
+"class": "open",
+"code": 200
+},
+"https://www.nbc.org.kh/english/index.php": {
+"class": "timeout",
+"code": null
+},
+"https://www.nbfira.org.bw/": {
+"class": "open",
+"code": 200
+},
+"https://www.nbkr.kg/index.jsp?lang=ENG": {
+"class": "open",
+"code": 200
+},
+"https://www.nbrb.by/": {
+"class": "timeout",
+"code": null
+},
+"https://www.nbrm.mk/pocetna-en.nspx": {
+"class": "wall",
+"code": 403
+},
+"https://www.nbt.tj/en/": {
+"class": "open",
+"code": 200
+},
+"https://www.nebraska.gov/sos/corp/corpsearch.cgi": {
+"class": "wall",
+"code": 200
+},
+"https://www.nevisfsrc.com/": {
+"class": "open",
+"code": 200
+},
+"https://www.nfa.futures.org/basicnet/": {
+"class": "open",
+"code": 200
+},
+"https://www.njportal.com/DOR/businessrecords/": {
+"class": "open",
+"code": 200
+},
+"https://www.nssmc.gov.ua/en/": {
+"class": "open",
+"code": 200
+},
+"https://www.nyilvantarto.hu/evny-lekerdezo/": {
+"class": "ssl",
+"lax": "open",
+"code": 200
+},
+"https://www.nzbn.govt.nz/": {
+"class": "open",
+"code": 200
+},
+"https://www.ojk.go.id/en/Default.aspx": {
+"class": "timeout",
+"code": null
+},
+"https://www.oktatas.hu/hivatali_ugyek": {
+"class": "open",
+"code": 200
+},
+"https://www.orcjamaica.com/": {
+"class": "open",
+"code": 200
+},
+"https://www.osae.pt": {
+"class": "open",
+"code": 200
+},
+"https://www.osc.ca/en": {
+"class": "open",
+"code": 200
+},
+"https://www.osfi-bsif.gc.ca/eng/wt-ow/Pages/wwr-er.aspx?sc=1&gc=2#WWRLink12": {
+"class": "open",
+"code": 200
+},
+"https://www.pcma.ps/portal/english/Pages/Home.aspx": {
+"class": "http",
+"code": 404
+},
+"https://www.pma.ps/en/": {
+"class": "open",
+"code": 200
+},
+"https://www.princeedwardisland.ca/en/information/justice-and-public-safety/securities": {
+"class": "open",
+"code": 200
+},
+"https://www.qfcra.com/": {
+"class": "http",
+"code": 307
+},
+"https://www.qfma.org.qa/english/Pages/default.aspx": {
+"class": "open",
+"code": 200
+},
+"https://www.rakicc.com/": {
+"class": "wall",
+"code": 200
+},
+"https://www.rbf.gov.fj/": {
+"class": "http",
+"code": 307
+},
+"https://www.rbi.org.in/commonperson/English/Scripts/BanksInIndia.aspx": {
+"class": "open",
+"code": 200
+},
+"https://www.rbm.mw/": {
+"class": "open",
+"code": 200
+},
+"https://www.rbz.co.zw/": {
+"class": "open",
+"code": 200
+},
+"https://www.regierung-mv.de/Landesregierung/jm/Zustaendigkeiten/Stiftungswesen/": {
+"class": "open",
+"code": 200
+},
+"https://www.register-iri.com/corporate/": {
+"class": "ssl",
+"lax": "open",
+"code": 200
+},
+"https://www.registrargeneral.gov.mw/": {
+"class": "ssl",
+"lax": "http",
+"code": 503
+},
+"https://www.registrarofcompanies.gov.bm/": {
+"class": "open",
+"code": 200
+},
+"https://www.registre-entreprises.tn/rne-public": {
+"class": "open",
+"code": 200
+},
+"https://www.registreentreprises.gouv.qc.ca/RQAnonymeGR/GR/GR03/GR03A2_19A_PIU_RechEnt_PC/PageRechSimple.aspx?T1.CodeService=S00436&Clng=F&WT.co_f=239df6a1f9ccfcd3b941438322839291": {
+"class": "wall",
+"code": 403
+},
+"https://www.registrodeempresasysociedades.cl/": {
+"class": "open",
+"code": 200
+},
+"https://www.resbank.co.za/": {
+"class": "open",
+"code": 200
+},
+"https://www.roc.doj.gov.fm/": {
+"class": "http",
+"code": 503
+},
+"https://www.roc.gov.bn/": {
+"class": "timeout",
+"code": null
+},
+"https://www.rrq.gouv.qc.ca/en/services/services_en_ligne/rcr/Pages/consultation_rrs.aspx": {
+"class": "open",
+"code": 200
+},
+"https://www.rsk.is/english": {
+"class": "open",
+"code": 200
+},
+"https://www.rues.org.co/": {
+"class": "open",
+"code": 200
+},
+"https://www.rzp.cz/eng/index.html": {
+"class": "open",
+"code": 200
+},
+"https://www.saarland.de/4402.htm": {
+"class": "http",
+"code": 403
+},
+"https://www.sar.gob.hn/consulta-rtn/": {
+"class": "http",
+"code": 404
+},
+"https://www.saren.gob.ve/registro-mercantil/": {
+"class": "open",
+"code": 200
+},
+"https://www.sbs.gob.pe/": {
+"class": "http",
+"code": 302
+},
+"https://www.sc.com.my/": {
+"class": "open",
+"code": 200
+},
+"https://www.sca.gov.ae/en/home.aspx": {
+"class": "open",
+"code": 200
+},
+"https://www.sca.gov.ae/en/open-data/mutual-funds.aspx": {
+"class": "open",
+"code": 200
+},
+"https://www.scb.gov.bs/": {
+"class": "open",
+"code": 200
+},
+"https://www.schleswig-holstein.de/DE/Fachinhalte/S/stiftungen/stiftungsdatenbank.html": {
+"class": "http",
+"code": 404
+},
+"https://www.scmn.me/en/": {
+"class": "open",
+"code": 200
+},
+"https://www.sebon.gov.np/": {
+"class": "open",
+"code": 200
+},
+"https://www.sec.gov.bd/": {
+"class": "open",
+"code": 200
+},
+"https://www.sec.gov.lk/": {
+"class": "open",
+"code": 200
+},
+"https://www.sec.gov/edgar/searchedgar/webusers.htm": {
+"class": "open",
+"code": 200
+},
+"https://www.sec.or.th/EN": {
+"class": "http",
+"code": 403
+},
+"https://www.sec.state.vt.us/corporationsbusiness-services.aspx": {
+"class": "dns",
+"code": null
+},
+"https://www.seczambia.org.zm/": {
+"class": "open",
+"code": 200
+},
+"https://www.sedar.com/": {
+"class": "wall",
+"code": 200
+},
+"https://www.seprec.gob.bo/": {
+"class": "open",
+"code": 200
+},
+"https://www.serc.gov.kh/english/index.php": {
+"class": "open",
+"code": 200
+},
+"https://www.shams.ae/business-setup/licensing": {
+"class": "open",
+"code": 200
+},
+"https://www.sib.gob.gt/web/sib/inicio": {
+"class": "http",
+"code": 403
+},
+"https://www.sif.admin.ch/de/limited-qualified-investor-funds-lqif": {
+"class": "open",
+"code": 200
+},
+"https://www.skm.gov.my/ms/": {
+"class": "open",
+"code": 200
+},
+"https://www.smv.gob.pe/": {
+"class": "open",
+"code": 200
+},
+"https://www.solomonbusinessregistry.gov.sb/companies/how-to-search-companies/searching-for-a-company/": {
+"class": "open",
+"code": 200
+},
+"https://www.sos.ok.gov/corp/corpInquiryFind.aspx": {
+"class": "open",
+"code": 200
+},
+"https://www.sos.state.co.us/biz/BusinessEntityCriteriaExt.do": {
+"class": "open",
+"code": 200
+},
+"https://www.sos.state.nm.us/business-services/online-services/": {
+"class": "open",
+"code": 200
+},
+"https://www.sos.wa.gov/corps/corps_search.aspx": {
+"class": "open",
+"code": 200
+},
+"https://www.sosnc.gov/search/index/corp": {
+"class": "http",
+"code": 404
+},
+"https://www.spcfz.ae/": {
+"class": "open",
+"code": 200
+},
+"https://www.sra.org.uk/consumers/find-use-instruct-solicitor/find-solicitor/": {
+"class": "wall",
+"code": 403
+},
+"https://www.sri.gob.ec/web/guest/RUC": {
+"class": "http",
+"code": 404
+},
+"https://www.ssm-einfo.my/index.php": {
+"class": "open",
+"code": 200
+},
+"https://www.statelaw.go.ke/": {
+"class": "open",
+"code": 200
+},
+"https://www.statistik.at/atlas/blick/": {
+"class": "open",
+"code": 200
+},
+"https://www.statistikportal.de/de/produkte/gemeindeverzeichnis": {
+"class": "open",
+"code": 200
+},
+"https://www.sugef.fi.cr/": {
+"class": "open",
+"code": 200
+},
+"https://www.sugeval.fi.cr": {
+"class": "open",
+"code": 200
+},
+"https://www.sunarp.gob.pe/index.asp": {
+"class": "open",
+"code": 200
+},
+"https://www.sunaval.gob.ve/": {
+"class": "open",
+"code": 200
+},
+"https://www.superbancos.gob.ec/bancos/": {
+"class": "timeout",
+"code": null
+},
+"https://www.supercias.gob.ec/portalscvs/": {
+"class": "timeout",
+"code": null
+},
+"https://www.superfinanciera.gov.co": {
+"class": "open",
+"code": 200
+},
+"https://www.superintendencia.gob.ni": {
+"class": "timeout",
+"code": null
+},
+"https://www.thueringen.de/th3/tlvwa/anwendungen/stiftungsverzeichnis/index.aspx": {
+"class": "open",
+"code": 200
+},
+"https://www.ticaretsicil.gov.tr/view/hizlierisim/girisyap.php": {
+"class": "wall",
+"code": 200
+},
+"https://www.tpsnet.org/": {
+"class": "dns",
+"code": null
+},
+"https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Servicio/1278000694977/Tramite": {
+"class": "open",
+"code": 200
+},
+"https://www.treasury.gov.cy/treasury/treasurynew.nsf/index_gr/index_gr?opendocument": {
+"class": "http",
+"code": 403
+},
+"https://www.tryggingareftirlitid.fo/fo/english/welcome": {
+"class": "open",
+"code": 200
+},
+"https://www.ttsec.org.tt/": {
+"class": "open",
+"code": 200
+},
+"https://www.twofour54.com/en/": {
+"class": "open",
+"code": 200
+},
+"https://www.uid.admin.ch/": {
+"class": "open",
+"code": 200
+},
+"https://www.ukrlp.co.uk/ukrlp/ukrlp.first": {
+"class": "open",
+"code": 200
+},
+"https://www.unternehmensregister.de": {
+"class": "open",
+"code": 200
+},
+"https://www.wdfi.org/apps/CorpSearch/Search.aspx": {
+"class": "dns",
+"code": null
+},
+"https://www.wien.gv.at/english/e-government/business/register/public-query-gisa.html": {
+"class": "open",
+"code": 200
+},
+"https://www.wpk.de/eng/": {
+"class": "ssl",
+"lax": "open",
+"code": 200
+},
+"https://www.xn--morilandcourt-wqb.govt.nz/en": {
+"class": "open",
+"code": 200
+},
+"https://www.zahnaerztekammer.at/patientinnen/zahnarztsuche#Zahn%C3%A4rzteliste": {
+"class": "http",
+"code": 404
+},
+"https://www.zahnaerztekammer.at/zahnarztsuche/suche": {
+"class": "open",
+"code": 200
+},
+"https://www2.bbv.com.bo/": {
+"class": "open",
+"code": 200
+},
+"https://www2.sii.cl/stc/noauthz": {
+"class": "open",
+"code": 200
+},
+"https://wyobiz.wy.gov/Business/FilingSearch.aspx": {
+"class": "open",
+"code": 200
+},
+"https://wyszukiwarkaregon.stat.gov.pl/appBIR/index.aspx": {
+"class": "open",
+"code": 200
+},
+"https://yukon.ca/en/securities-and-investing": {
+"class": "wall",
+"code": 403
+},
+"https://ziviltechniker.at/": {
+"class": "open",
+"code": 200
+},
+"http://registers.centralbank.ie": {
+"class": "open",
+"code": 200
+},
+"http://tcifsc.tc/departments/registries/companies": {
+"class": "http",
+"code": 500
+},
+"http://ursb.go.ug/": {
+"class": "timeout",
+"code": null
+},
+"http://www.acra.gov.sg": {
+"class": "open",
+"code": 200
+},
+"http://www.adgm.com": {
+"class": "open",
+"code": 200
+},
+"http://www.afa.ad": {
+"class": "timeout",
+"code": null
+},
+"http://www.agenciatributaria.es": {
+"class": "timeout",
+"code": null
+},
+"http://www.apr.gov.rs/eng/home.aspx": {
+"class": "open",
+"code": 200
+},
+"http://www.asic.gov.au": {
+"class": "open",
+"code": 200
+},
+"http://www.auditregister.org.uk": {
+"class": "open",
+"code": 200
+},
+"http://www.bahamas.gov.bs": {
+"class": "http",
+"code": 403
+},
+"http://www.bancaditalia.it": {
+"class": "open",
+"code": 200
+},
+"http://www.belastingdienst.nl": {
+"class": "open",
+"code": 200
+},
+"http://www.bolagsverket.se": {
+"class": "open",
+"code": 200
+},
+"http://www.bonairechamber.com": {
+"class": "open",
+"code": 200
+},
+"http://www.brela.go.tz/": {
+"class": "dns",
+"code": null
+},
+"http://www.burtgel.mn": {
+"class": "ssl",
+"lax": "open",
+"code": 200
+},
+"http://www.cac.gov.ng": {
+"class": "wall",
+"code": 403
+},
+"http://www.camado.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.camaraaguachica.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.camaraarmenia.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.camarabaq.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.camaracartago.org": {
+"class": "open",
+"code": 200
+},
+"http://www.camaracomercioarauca.com": {
+"class": "open",
+"code": 200
+},
+"http://www.camaradirecta.com": {
+"class": "timeout",
+"code": null
+},
+"http://www.camaradorada.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.camaraguajira.org": {
+"class": "open",
+"code": 200
+},
+"http://www.camarahonda.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.camaramedellin.com.co": {
+"class": "open",
+"code": 200
+},
+"http://www.camaraocana.com": {
+"class": "open",
+"code": 200
+},
+"http://www.camarapamplona.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.camarapereira.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.camarapiedemonte.com": {
+"class": "http",
+"code": 409
+},
+"http://www.camarasai.org": {
+"class": "open",
+"code": 200
+},
+"http://www.camarasanjose.org.co": {
+"class": "dns",
+"code": null
+},
+"http://www.camarasantarosa.org": {
+"class": "open",
+"code": 200
+},
+"http://www.camarasogamoso.org": {
+"class": "open",
+"code": 200
+},
+"http://www.camaratulua.org": {
+"class": "open",
+"code": 200
+},
+"http://www.camcciosevilla.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.ccamazonas.org.co": {
+"class": "timeout",
+"code": null
+},
+"http://www.ccas.org.co": {
+"class": "timeout",
+"code": null
+},
+"http://www.ccb.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.ccbarranca.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.ccbuga.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.ccbun.org": {
+"class": "open",
+"code": 200
+},
+"http://www.ccc.org.co": {
+"class": "wall",
+"code": 403
+},
+"http://www.cccartagena.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.cccasanare.co": {
+"class": "open",
+"code": 200
+},
+"http://www.cccauca.org.co": {
+"class": "refused",
+"code": null
+},
+"http://www.cccucuta.org.co": {
+"class": "timeout",
+"code": null
+},
+"http://www.ccduitama.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.ccfacatativa.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.ccflorencia.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.ccgirardot.org": {
+"class": "open",
+"code": 200
+},
+"http://www.ccibague.org": {
+"class": "open",
+"code": 200
+},
+"http://www.ccipiales.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.ccmagangue.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.ccmonteria.org.co": {
+"class": "http",
+"code": 404
+},
+"http://www.ccmpc.org.co/": {
+"class": "open",
+"code": 200
+},
+"http://www.ccneiva.org": {
+"class": "open",
+"code": 200
+},
+"http://www.ccoa.org.co": {
+"class": "refused",
+"code": null
+},
+"http://www.ccomerciotunja.org.co": {
+"class": "http",
+"code": 404
+},
+"http://www.ccpalmira.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.ccpasto.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.ccputumayo.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.ccq.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.ccsincelejo.org": {
+"class": "open",
+"code": 200
+},
+"http://www.ccsm.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.ccsurortolima.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.cctumaco.org": {
+"class": "open",
+"code": 200
+},
+"http://www.ccuraba.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.ccv.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.ccvalledupar.org.co": {
+"class": "open",
+"code": 200
+},
+"http://www.chamberofcommerce.sx": {
+"class": "open",
+"code": 200
+},
+"http://www.cipc.co.za": {
+"class": "refused",
+"code": null
+},
+"http://www.cipo.gov.dm": {
+"class": "open",
+"code": 200
+},
+"http://www.cis.gov.md": {
+"class": "http",
+"code": 500
+},
+"http://www.cnmv.es": {
+"class": "open",
+"code": 200
+},
+"http://www.companieshouse.gi": {
+"class": "open",
+"code": 200
+},
+"http://www.companieshouse.gov.uk": {
+"class": "open",
+"code": 200
+},
+"http://www.cr.gov.hk": {
+"class": "open",
+"code": 200
+},
+"http://www.crd.gov.sd/": {
+"class": "dns",
+"code": null
+},
+"http://www.crm.com.mk": {
+"class": "timeout",
+"code": null
+},
+"http://www.crps.me": {
+"class": "open",
+"code": 200
+},
+"http://www.dbd.go.th/dbdweb_en/main.php?filename=index": {
+"class": "http",
+"code": 404
+},
+"http://www.dcip.gov.zw": {
+"class": "timeout",
+"code": null
+},
+"http://www.dgft.gov.in": {
+"class": "open",
+"code": 200
+},
+"http://www.difc.ae/public-register": {
+"class": "wall",
+"code": 429
+},
+"http://www.drc.gov.lk": {
+"class": "open",
+"code": 200
+},
+"http://www.dzs.hr": {
+"class": "open",
+"code": 200
+},
+"http://www.empleo.gob.es": {
+"class": "dns",
+"code": null
+},
+"http://www.fsc.gov.ck": {
+"class": "wall",
+"code": 200
+},
+"http://www.gov.sz/index.php?option=com_content&view=article&id=522": {
+"class": "timeout",
+"code": null
+},
+"http://www.handelsregister.de": {
+"class": "open",
+"code": 200
+},
+"http://www.infogreffe.com": {
+"class": "open",
+"code": 200
+},
+"http://www.ipa.gov.pg": {
+"class": "open",
+"code": 200
+},
+"http://www.ird.gov.hk/eng/tax/bre.htm": {
+"class": "open",
+"code": 200
+},
+"http://www.iros.go.kr": {
+"class": "open",
+"code": 200
+},
+"http://www.juceal.al.gov.br": {
+"class": "timeout",
+"code": null
+},
+"http://www.ksd.or.kr": {
+"class": "open",
+"code": 200
+},
+"http://www.kvk.nl/english": {
+"class": "http",
+"code": 404
+},
+"http://www.lbr.lu": {
+"class": "open",
+"code": 200
+},
+"http://www.mcic.gov.ki": {
+"class": "open",
+"code": 200
+},
+"http://www.napr.gov.ge": {
+"class": "open",
+"code": 200
+},
+"http://www.nsdl.co.in": {
+"class": "http",
+"code": 301
+},
+"http://www.nts.go.kr": {
+"class": "open",
+"code": 200
+},
+"http://www.onrc.ro": {
+"class": "open",
+"code": 200
+},
+"http://www.pacra.org.zm": {
+"class": "open",
+"code": 200
+},
+"http://www.registradores.org": {
+"class": "open",
+"code": 200
+},
+"http://www.registroimprese.it": {
+"class": "open",
+"code": 200
+},
+"http://www.roc.gov.bd": {
+"class": "open",
+"code": 200
+},
+"http://www.ros.mha.gov.sg": {
+"class": "dns",
+"code": null
+},
+"http://www.scb.se/en_/": {
+"class": "open",
+"code": 200
+},
+"http://www.sec.gov.ph": {
+"class": "wall",
+"code": 403
+},
+"http://www.secp.gov.pk": {
+"class": "wall",
+"code": 403
+},
+"http://www.serve.gov.tl": {
+"class": "open",
+"code": 200
+},
+"http://www.sifa.ws": {
+"class": "open",
+"code": 200
+},
+"http://www.skatteverket.se/servicelankar/otherlanguages/inenglish.4.12815e4f14a62bc048f4edc.html": {
+"class": "open",
+"code": 200
+},
+"http://www.statiasabachamber.com": {
+"class": "open",
+"code": 200
+},
+"http://www.suace.gov.py": {
+"class": "open",
+"code": 200
+},
+"http://www.surinamechamber.com": {
+"class": "open",
+"code": 200
+},
+"http://www.taxes.gov.az": {
+"class": "open",
+"code": 200
+},
+"http://www.tuvaluislands.com/gov_addresses.htm": {
+"class": "dns",
+"code": null
+},
+"http://www.ur.gov.lv": {
+"class": "open",
+"code": 200
+},
+"http://www.vfsc.vu": {
+"class": "open",
+"code": 200
+},
+"http://www.zefix.ch/": {
+"class": "open",
+"code": 200
+}
+}
